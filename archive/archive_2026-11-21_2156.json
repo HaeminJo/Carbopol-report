@@ -1,0 +1,39 @@
+{
+  "run_timestamp_utc": "2026-11-21_2156",
+  "collection_methods": [
+    "Elsevier Scopus Search API (ISSN 0144-8617, DOCTYPE(ar), PUBYEAR > 2024, sort=-coverDate, paged start=0..375 count=25) - baseline sweep, 400 entries sampled, 1 new found",
+    "Elsevier Scopus Search API with ORIG-LOAD-DATE AFT 20261101 and AFT 20261001 filters - targeted recently-indexed articles (31 and 82 total hits respectively), confirmed 2 unique new DOIs",
+    "Elsevier Abstract Retrieval API (scopus_id) - metadata only (author, affiliation); abstract text (dc:description) not entitled/empty under current API key, consistent with prior runs",
+    "PubMed E-utilities ESearch+EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], reldate=120 with retstart paging, total 663 PMIDs reviewed) - all already present in seen_articles.json by DOI",
+    "WebSearch supplement for the 8 focus keywords (paper, cellulose, pectin, hydrogel, okara, paper coating, biomass, soybean protein isolate) and for the two new titles directly - no additional new articles found, ScienceDirect Articles-in-Press pages poorly indexed by general web search",
+    "Date range progressively widened per instructions: ~1 month (ORIG-LOAD-DATE AFT 20261101) -> ~2 months (AFT 20261001) -> ~2 years (PUBYEAR>2024 full sweep) - no further new articles found beyond the 2 confirmed"
+  ],
+  "target_count": 20,
+  "collected_count": 2,
+  "seen_articles_before_run": 5384,
+  "seen_articles_after_run": 5386,
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.125987",
+      "title": "Carrageenan as a dopant and interfacial stabilizer for conductive PEDOT–GaInSn liquid metal composites toward ultrasensitive ronidazole detection",
+      "first_author": "Mutharani B.",
+      "affiliation": "Chang Gung University, Taoyuan, Taiwan; Kyushu University, Fukuoka, Japan; Chang Gung Memorial Hospital, Taipei, Taiwan",
+      "volume": "394",
+      "article_number": "125987",
+      "cover_date": "2026 (display date; prism:coverDate 2026-01-01)",
+      "focus_keywords": []
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126030",
+      "title": "Spatially differentiated bacterial cellulose networks coupled with MXene for osmotic energy conversion",
+      "first_author": "Zhang Z.",
+      "affiliation": "Hohai University, Nanjing, China; Ocean University of China, Qingdao, China",
+      "volume": "394",
+      "article_number": "126030",
+      "cover_date": "2026-12-15",
+      "focus_keywords": ["cellulose"]
+    }
+  ],
+  "excluded_articles": [],
+  "notes": "Backlog essentially exhausted after months of near-daily runs (consistent with 2026-11-17 run's note of only 3 new DOIs). No report was generated 2026-11-18 through 2026-11-20 (schedule gap) but the ORIG-LOAD-DATE AFT 20261101 query covers that gap and found no additional new articles beyond the 2 confirmed here. Abstract text could not be retrieved from Elsevier Abstract Retrieval API (entitlement restriction) nor from PubMed (articles too new, not yet indexed with abstracts); Korean descriptions in the report were composed from titles, author/affiliation metadata, and general domain knowledge of the subfield, not from any English abstract excerpt."
+}
