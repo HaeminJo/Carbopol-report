@@ -1,0 +1,59 @@
+{
+  "run_timestamp_utc": "2026-11-22_2151",
+  "collection_methods": [
+    "Elsevier Scopus Search API (ISSN 0144-8617, DOCTYPE(ar), ORIG-LOAD-DATE AFT 20261101, start=0..25, sort=-coverDate) - 1-month window, 35 total hits, 4 new DOIs found",
+    "Elsevier Scopus Search API (ISSN 0144-8617, DOCTYPE(ar), ORIG-LOAD-DATE AFT 20260801) - 3-month window, 217 total hits, same 4 new DOIs confirmed (no additional)",
+    "Elsevier Scopus Search API (ISSN 0144-8617, DOCTYPE(ar), ORIG-LOAD-DATE AFT 20260601) - 6-month window, 372 total hits, same 4 new DOIs confirmed (no additional; convergence confirms backlog is exhausted beyond these 4)",
+    "Elsevier Abstract Retrieval API (by DOI) - metadata only; dc:description (abstract text) not entitled/empty under current API key, consistent with prior runs",
+    "PubMed E-utilities ESearch+EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], reldate=180, 200 PMIDs fetched via EFetch) - all 200 already present in seen_articles.json by DOI; 0 new (the 4 new Elsevier DOIs are too recent/Article-in-Press and not yet PubMed-indexed)",
+    "WebSearch supplement for the 8 focus keywords (paper, cellulose, pectin, hydrogel, okara, paper coating, biomass, soybean protein isolate) and for each of the 4 new titles directly - no additional new articles found; ScienceDirect Articles-in-Press pages poorly indexed by general web search"
+  ],
+  "target_count": 20,
+  "collected_count": 4,
+  "seen_articles_before_run": 5386,
+  "seen_articles_after_run": 5390,
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126002",
+      "title": "Bio-inspired ductile polysaccharide fibers via deep eutectic solvent-mediated structural evolution",
+      "first_author": "Zhou Z.",
+      "affiliation": "Donghua University, Shanghai, China",
+      "cover_date": "2026-12-15",
+      "volume": "394",
+      "article_number": "126002",
+      "focus_keywords": []
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126027",
+      "title": "Iodine binding and retrogradation of amylosucrase-modified maize, cassava, and potato amylopectins",
+      "first_author": "Mo X.",
+      "affiliation": "Fujian Agriculture and Forestry University, Fuzhou, China",
+      "cover_date": "2026-12-15",
+      "volume": "394",
+      "article_number": "126027",
+      "focus_keywords": []
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126035",
+      "title": "Aptamer-guided bioactive polysaccharide nanoparticles for targeted pancreatic cancer therapy",
+      "first_author": "Hsiao C.H.",
+      "affiliation": "Far Eastern Memorial Hospital, New Taipei City, Taiwan",
+      "cover_date": "2026-12-15",
+      "volume": "394",
+      "article_number": "126035",
+      "focus_keywords": []
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126034",
+      "title": "Regioselective fucoidan O-deacetylases enable chemoenzymatic polysaccharide engineering and reveal acetylation-dependent anticoagulant activity",
+      "first_author": "Rubtsov N.K.",
+      "affiliation": "G. B. Elyakov Pacific Institute of Bioorganic Chemistry, Far Eastern Branch of Russian Academy of Sciences, Vladivostok, Russia",
+      "cover_date": "2026-12-15",
+      "volume": "394",
+      "article_number": "126034",
+      "focus_keywords": []
+    }
+  ],
+  "excluded_articles": [],
+  "notes": "Backlog remains essentially exhausted, consistent with the 2026-11-21 run (2 new) and 2026-11-17 run (3 new). Three progressively widened Scopus ORIG-LOAD-DATE windows (1/3/6 months) all converged on the same 4 new DOIs, confirming no additional unseen research articles exist within the 6-month window. PubMed supplement found 0 new (the 4 new DOIs are Articles-in-Press for the 2026-12-15 issue, Volume 394, not yet PubMed-indexed). None of the 4 titles contain any of the 8 focus keywords explicitly, so the focus-analysis section in this run's report lists 0 matching papers (article 1, on polysaccharide fibers, was discussed in the general analysis with a hedge that cellulose involvement is plausible but unconfirmed from title/metadata alone). Abstract text could not be retrieved from Elsevier Abstract Retrieval API (entitlement restriction, same as all prior runs) nor from PubMed (too new). Korean summaries in the report were composed from titles, author/affiliation metadata, and general domain knowledge of the subfield, not from any English abstract excerpt, per the language rule."
+}
