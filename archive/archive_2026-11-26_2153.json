@@ -1,0 +1,532 @@
+{
+  "run_timestamp_utc": "2026-11-26_2153",
+  "collection_methods": [
+    "PubMed E-utilities ESearch (db=pubmed, term=Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], datetype=pdat, reldate=30, retmax=200) - 116 total hits in last 30 days",
+    "Compared 116 PMIDs against state/seen_articles.json (5390 entries accumulated from prior runs) - 27 new PMIDs identified",
+    "PubMed EFetch (retmode=xml) on the 27 new PMIDs for full title, abstract, authors, DOI, pubdate, publication type",
+    "Elsevier ScienceDirect Search API (api.elsevier.com/content/search/scidir, ISSN 0144-8617) attempted as primary/supplementary source per routine instructions - API key present and valid format, but endpoint returned HTTP 410 (Gone / deprecated), so no Elsevier data was used this run",
+    "Target of 20 new eligible research articles was already exceeded via PubMed alone (26 eligible), so no WebSearch supplementation or date-range widening was needed"
+  ],
+  "target_count": 20,
+  "collected_count": 26,
+  "seen_articles_before_run": 5390,
+  "seen_articles_after_run": 5416,
+  "included_articles": [
+    {
+      "pmid": "43085907",
+      "title": "Enhanced cellulose dissolution and structure-property relationships in dry-jet wet-spun lyocell monofilaments from sequentially pretreated pulp.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Pretreatment of dissolving pulp before NMMO dissolution is a promising route to intensify the lyocell process, yet its translation to final filament properties remains largely unexplored. Here, cellulose dopes were prepared from hardwood dissolving pulp and dry-jet wet spun into monofilaments, establishing a complete dope-to-filament property chain. The combined pretreatment reduced undissolved particles from ~690 to ~13 and the average particle size from 33.13 to 9.52 μm. Rheology revealed enhanced macromolecular disentanglement with lower viscosity (930 to 650 Pa·s) and faster relaxation (0.0234 to 0.0147 s), i.e., favorable for stable spinning. Furthermore, in the filaments, XRD confirmed that this pretreatment eliminated residual cellulose I domains and yielded a phase-pure cellulose II structure with increased crystallinity of 66.14% and an apparent crystallite size of 4.64 nm. This structural homogeneity translated into a smooth, defect-free filament surface, higher thermal stability (Tmax 329.1-332.2 °C; residual mass 8.5-12.6%) and superior tensile performance, where tenacity increased by ~20%, from 3.11 to 3.73 g/den (grams per denier) at a moderate elongation of 7.39%. These results establish the combined NaOH + cryogenic milling pretreatment as an effective, energy-efficient strategy to intensify cellulose dissolution and deliver regenerated lyocell monofilaments with improved structural uniformity, thermal resistance and tensile behavior.",
+      "authors": [
+        "Hamza Malik",
+        "Han Di",
+        "Anqi Li",
+        "Xin Lei",
+        "Jian He",
+        "Zhenyu Jiang",
+        "Hui Zhang",
+        "Yong Liu",
+        "Jianyong Yu"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126037",
+      "pubdate": "2026-11-14"
+    },
+    {
+      "pmid": "43085905",
+      "title": "Aptamer-guided bioactive polysaccharide nanoparticles for targeted pancreatic cancer therapy.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC), which is the predominant form of pancreatic cancer, remains a lethal malignancy because of its asymptomatic onset, deep anatomical location, and high metastatic potential. Conventional treatments, including surgery, chemotherapy, and radiotherapy, provide limited survival benefits because of late diagnosis, chemoresistance, and systemic toxicity. Nanoparticle (NP)-based targeted therapy is a promising strategy to address these limitations by improving biopolymer stability, prolonging circulation times, and facilitating tumor-specific accumulation. In this study, a multifunctional NP platform was developed based on arginine-modified chitosan (ACS), a biocompatible and pH-responsive polysaccharide that enhances cellular uptake and promotes endosomal escape. To further improve therapeutic performance, D-α-tocopherol polyethylene glycol succinate (TPGS) and fucoidan (FD) were grafted to form the synergistic TPGS-g-FD (TSFD) copolymer. For active targeting, the cholecystokinin B receptor-specific aptamer AP1153 was electrostatically attached to ACS/TSFD NPs, resulting in AP1153@ACS/TSFD NPs. In vivo studies using an orthotopic PDAC mouse model showed favorable biodistribution, improved tumor targeting, significant antitumor efficacy, and minimal systemic toxicity. These results indicate the potential application of AP1153@ACS/TSFD NPs as a promising nanoplatform for targeted pancreatic cancer therapy.",
+      "authors": [
+        "Chi-Huang Hsiao",
+        "Chang-Hsun Ho",
+        "Hau-Lun Huang",
+        "Yi-Ting Wu",
+        "Kuo-Wei Chen",
+        "Yu-Hsin Lin"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126035",
+      "pubdate": "2026-11-13"
+    },
+    {
+      "pmid": "43085904",
+      "title": "Regioselective fucoidan O-deacetylases enable chemoenzymatic polysaccharide engineering and reveal acetylation-dependent anticoagulant activity.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Fucoidan bioactivity is governed by molecular weight and substitution pattern, yet methods for the regioselective modification of these complex polysaccharides remain limited. Here, we characterized two novel fucoidan O-deacetylases, AcWf1 and AcWf2, encoded within the fucoidan-utilization locus of Wenyingzhuangia fucanilytica CZ1127T and assigned to the SGNH and α/β-hydrolase superfamilies, respectively. Both enzymes acted on α-(1 → 3;1 → 4)-L-fucoidans. AcWf1 selectively removed 3-O-acetyl groups, whereas AcWf2 preferentially removed 4-O-acetyl groups from naturally acetylated fucoidans and showed broader specificity toward chemically O-acetylated, 2-sulfated derivatives. Exploiting this regioselectivity, we developed a chemoenzymatic strategy combining chemical O-acetylation, selective enzymatic deacetylation, and subsequent sulfation of unprotected hydroxyl groups to produce fucoidan derivatives with distinct predominant acetylation and sulfation patterns. In vitro coagulation assays indicated that acetylation was primarily associated with enhanced intrinsic-pathway activity, as reflected by prolonged APTT, with minimal effects on TT and PT before sulfation. Following sulfation, the high-molecular-weight derivative F2S_AcWf1S, containing 4-O-acetylated and 2,3-di-sulfated residues, required 3.0- and 5.2-fold lower concentrations than enoxaparin to double clotting time in the APTT and TT assays, respectively, and doubled PT at 18.32 μg/mL. These findings establish regioselective fucoidan deacetylases as tools for polysaccharide engineering and demonstrate that coordinated acetylation and sulfation patterns modulate anticoagulant potency and pathway selectivity.",
+      "authors": [
+        "N K Rubtsov",
+        "A S Silchenko",
+        "I V Taran",
+        "R A Shkrabov",
+        "N V Zvyagintsev",
+        "S P Ermakova"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126034",
+      "pubdate": "2026-11-12"
+    },
+    {
+      "pmid": "43085903",
+      "title": "Bilayer cellulose aerogel with distinct pore morphologies for dual-mode passive thermal management.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Dual-mode passive thermal management requires complementary solar reflection and absorption, yet integrating distinct pore architectures within a monolithic material remains challenging. Here, we report a cellulose-based bilayer aerogel fabricated through composition-dependent ice-templated assembly. Cellulose nanofibers provide a renewable framework and interfacial connectivity between the layers. In the heating layer, Fe3+ incorporation is associated with reduced pore alignment, while Ti3C2Tx MXene enables broadband solar absorption and photothermal conversion. The cooling layer combines vertically aligned channels with SiO₂ and PDMS to promote solar reflection and infrared emission. The cooling surface exhibits a solar reflectance of 97.8% and a mid-infrared emissivity of 98.6%, whereas the heating surface achieves a solar absorptance of 96.8%. The aerogel produces a cooling-mode temperature reduction of 5.36 °C relative to the uncovered reference cavity and reaches a heating-surface temperature of 68.7 °C under one-sun irradiation. The lightweight, hydrophobic structure supports over 833 times its own weight without visible deformation. Building simulations using 35 Chinese climate files predict annual HVAC energy savings of 5.28-27.35 MJ m-2 yr-1, demonstrating the potential of this bilayer architecture for passive building thermal management.",
+      "authors": [
+        "Changying Ren",
+        "Jiyu Zhang",
+        "Yapeng Zhang",
+        "Yuhan Zong",
+        "Jiawei Wang",
+        "Chenyang Cai",
+        "Zechang Wei",
+        "Hong Lei"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126032",
+      "pubdate": "2026-11-11"
+    },
+    {
+      "pmid": "43085902",
+      "title": "Spatially differentiated bacterial cellulose networks coupled with MXene for osmotic energy conversion.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Salinity-gradient energy recovery requires ion-selective membranes with mechanical integrity and operational stability. Bacterial cellulose provides a renewable fibrous framework for coupling these functions. Here, fragmented TEMPO-oxidized bacterial cellulose (STOBC), continuous TEMPO-oxidized bacterial cellulose (TOBC), and Ti3C2Tx MXene were sequentially assembled into a self-supporting asymmetric membrane (STM). The STOBC entrance region, TOBC intermediate network, and lamellar MXene region were designed for cation partitioning, transport bridging, and nanoconfined migration, respectively. At matched total cellulose and MXene loadings, STM exhibited higher NaCl power output than the STOBC/MXene and TOBC/MXene bilayers. Under 50-fold KCl and NaCl gradients, maximum power densities were 0.71 and 0.65 W m-2, respectively, with the latter 4.06 times that of the pure-MXene control. STM also exhibited a dry tensile strength of approximately 30 MPa, a fracture strain of 3.8%, Na+ uptake of 27.5 mg g-1, apparent K+ transference numbers of approximately 0.80 or higher over 5-50-fold KCl gradients, a directional transport ratio of 1.27, and 84% current retention during a 10 h static-cell NaCl test. These results support spatial differentiation of cellulose networks as a structural approach to integrating ion partitioning, osmotic-energy conversion, and dry mechanical integrity within the tested membrane system.",
+      "authors": [
+        "Zheng Zhang",
+        "Yuheng Ma",
+        "Jianfeng Zhang",
+        "Hongzhi Cui"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126030",
+      "pubdate": "2026-11-11"
+    },
+    {
+      "pmid": "43085900",
+      "title": "Iodine binding and retrogradation of amylosucrase-modified maize, cassava, and potato amylopectins.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Enzymatic modifications of amylopectin are gaining increasing interest. Amylosucrase from Neisseria polysaccharea (ASNP) elongates amylopectin unit chains from the non-reducing ends, equipping the amylopectin with additional functionalities upon structural modification. Knowledge on the relationships between the branched backbone of amylopectin and its properties upon ASNP modification remains scarce. This study investigated the iodine staining and retrogradation of chain-elongated amylopectins and highlighted the importance of amylopectin backbone using maize, cassava, and potato amylopectins as a model system. Gelation occurred in the course of ASNP modification, and the gelation interfered with the kinetics of the ASNP modification. The gelation could occur very fast in the freshly prepared solution of ASNP-modified amylopectin, which hindered its complexation with iodine and significantly biased the relationship between chain length and iodine staining. A densely branched structure seemed to favor the intra-molecular association of adjacent external chains but hinder the formation of a helical conformation by external chains. A loose branched backbone could inhibit intra-molecular association during short-term storage and the formation of long-range ordered structures in long-term retrogradation. The results provided novel insights into the ASNP modification of amylopectin and possessed the significance of guiding the production and application of ASNP-modified amylopectin as a novel material.",
+      "authors": [
+        "Xiaoyan Mo",
+        "Jieyu Lin",
+        "Bin Li",
+        "Fan Zhu",
+        "Hongliang Zeng",
+        "Baodong Zheng",
+        "Yi Zhang",
+        "Chuanjie Chen"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126027",
+      "pubdate": "2026-11-11"
+    },
+    {
+      "pmid": "43085899",
+      "title": "Mechanism of enhanced ordered assembly of debranched high-amylose maize starch under molecular crowding.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "In conventional preparation methods of resistant starch, the efficient self-assembly and compact packing of starch molecules are limited by insufficient intermolecular interactions. To compensate for deficiency, this study proposed an effective approach to prepare resistant starch with controlled digestibility via pullulanase debranching and polyethylene glycol (PEG) mediated molecular crowding. Multi-scale structural analyses revealed that PEG mediated molecular crowding profoundly enhanced the starch's ordered structures and promoted rearrangement and compact packing of starch chains. Specifically, XRD showed a substantial increase in total relative crystallinity from 9.57% to 20.38%. Furthermore, FTIR spectroscopy (R1047/1022 ratio elevated from 0.732 to 0.823) and Raman spectroscopy (FWHM480 decreased from 18.57 to 14.41 cm-1) collectively confirmed that PEG increased short-range molecular order and compact assembly of double helices. Additionally, thermal stability was markedly enhanced: at 40% PEG, ΔH elevated from 6.78 to 10.37 J/g, and Tmax shifted upward by 4.8 °C. In observation of starch morphology, loose porous aggregates transformed into highly compact solid blocks, creating rigid gels with hardness approaching 300 g. Ultimately, in vitro digestion demonstrated that resistant starch (RS) content significantly increased from 19.16% to 51.66%. These findings provide theoretical support for developing functional type 3 resistant starch (RS3) based on molecular crowding effect.",
+      "authors": [
+        "Chao Xu",
+        "Zhijie Zhu",
+        "Zijun Yu",
+        "Wenjing Li",
+        "Xianfeng Du",
+        "Xu Chen"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126026",
+      "pubdate": "2026-11-11"
+    },
+    {
+      "pmid": "43085897",
+      "title": "Zn2+-coordinated cellulose acetate composite films with enhanced mechanical robustness and multifunctional performance.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Developing transparent cellulose-based films with enhanced mechanical performance and multifunctional properties remains challenging due to the inherent trade-off between mechanical reinforcement and optical transparency in traditional cellulose acetate films. Herein, a coordinated strategy was developed to construct multifunctional cellulose acetate composite films by integrating pyridine-functionalized polyethylenimine (PEI) and Zn2+-mediated interactions. The PEI was modified via Schiff base condensation with 4-pyridinecarboxaldehyde to introduce pyridine coordination sites, followed by incorporation of Zn2+ and tea polyphenols to promote possible coordination interactions and hydrogen bonding within the composite matrix. The optimized composite film exhibited excellent optical transparency, with a transmittance of 80.74% at 550 nm, and increased mechanical strength of approximately 32 MPa. Meanwhile, the composite films exhibited improved thermal stability and retained their macroscopic integrity after immersion in different chemical media. The composite films exhibited antibacterial activity against Escherichia coli and Staphylococcus aureus, while strawberry preservation experiments demonstrated reduced moisture loss and delayed deterioration during storage. This work provides a molecular engineering strategy combining functionalized PEI, Zn2+, and tea polyphenols for constructing transparent and multifunctional cellulose-based films for sustainable packaging applications.",
+      "authors": [
+        "Sijie Zhuang",
+        "Miao Zhang",
+        "Lianxi Sun",
+        "Lei Dai",
+        "Zhibin He",
+        "Zhu Long",
+        "Yahui Meng"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126024",
+      "pubdate": "2026-11-10"
+    },
+    {
+      "pmid": "43085896",
+      "title": "Mechanochromic, self-healable and adhesive cellulose nanocrystal liquid crystal eutectogels with environment adaptability for wireless monitoring and human-computer interaction.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Bioinspired, skin-like hydrogel conductors with robust self-healing and mechanical sensing capabilities hold great promise for next-generation soft electronics. However, conventional hydrogels suffer from freezing at subzero temperatures and dehydrating in ambient environments, significantly limiting their practical applications. Herein, a sustainable solar-induced polymerization method was developed to fabricate dynamic cellulose nanocrystal liquid crystal (CNC-LC) eutectogels. The prepared eutectogels integrated high stretchability (~800%), excellent self-healing capability (90%), stable self-adhesion (~49 kPa), extreme frost resistance (-50 °C), and robust ionic conductivity (6.27 mS cm-1) within a single matrix. Intriguingly, cholesteric CNC backbones incorporated into polymerizable deep eutectic solvents (PDES) successfully self-assembled into ordered LC structures during the photopolymerization process, which endowed the eutectogels with dynamic, deformation-responsive mechanochromic birefringence. Utilizing these merits, the eutectogel was successfully assembled into a wide-range and environment-tolerant flexible strain sensor for real-time wireless monitoring and human-computer interaction control. This work provides a versatile platform for designing wide-range and environment-tolerant wearable epidermal sensors with reliable environmental tolerance, offering great potential for smart artificial skins, wearable medical monitoring, and advanced soft robotics.",
+      "authors": [
+        "Jifei Zhang",
+        "Jie Yu",
+        "Yihao Zhang",
+        "Jincheng Zha",
+        "Bing Wang",
+        "Wenfeng Ren",
+        "Shao-Fei Sun",
+        "Sanwei Hao",
+        "Changyou Shao",
+        "Runcang Sun"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126023",
+      "pubdate": "2026-11-10"
+    },
+    {
+      "pmid": "43085895",
+      "title": "Gastrodin-assisted Monascus fermentation remodels highland barley starch: Multiscale structure, weak-gel formation and reduced in vitro digestibility.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Designing starch gels that combine low flow resistance with reduced digestibility remains challenging. This study investigated gastrodin-assisted Monascus fermentation as a strategy to regulate multiscale remodelling and weak-gel formation of highland barley starch. Pasting, rheological, textural, LF-NMR, SEM, IDDSI-related, structural, thermal, and in vitro digestion analyses were used to link molecular changes with gel functionality. Responses depended on fermentation time and gastrodin level, with 0.16% gastrodin and 8 d fermentation (FG0.16-8) producing the most representative low-resistance weak gel. FG0.16-8 showed the lowest PV, TV, BD, and FV (16.33, 11.00, 5.33, and 90.67 mPa·s), the lowest consistency coefficient (9.835 Pa·sⁿ), reduced viscoelastic moduli, and decreased gel strength and hardness. These changes were accompanied by an A₂₂-dominated immobilised-water distribution, water mobility, a loose porous network, partial depolymerisation, chain-length redistribution, and localised ordered reassociation. FG0.16-8 also exhibited a high intramolecular hydrogen-bond proportion (66.31%), low intermolecular hydrogen-bond and free hydroxyl contributions (29.59% and 4.10%), thermal resistance, and the lowest final hydrolysis extent (30.73%), HI (27.65%), and pGI (32.03%). These findings demonstrate that gastrodin-assisted fermentation coordinates molecular depolymerisation and ordered reassociation, thereby regulating the structure-property-digestibility relationships of highland barley starch and providing a structural basis for designing starch systems with tailored functionality.",
+      "authors": [
+        "Wentao Pan",
+        "Zhen Cao",
+        "Ziqiang Huang",
+        "Jianhua Xie",
+        "Zhibing Huang"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126018",
+      "pubdate": "2026-11-10"
+    },
+    {
+      "pmid": "43085894",
+      "title": "Catechol-functionalized chitosan nanofiber-coated ZIF-8 composite gauze for rapid hemostasis and antibacterial activity.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "To meet the urgent need for rapid hemostasis, potent antibacterial activity, and good biocompatibility in emergency settings, this study developed a hemostatic gauze (CACS@CMGZ) by depositing catecholated chitosan (CACS) nanofibers onto a carboxymethylated cotton nonwoven gauze preloaded with ZIF-8 nanoparticles (CMGZ). The CACS nanofiber layer fulfills two key functions: it efficiently adsorbs fibrinogen to form a physical barrier, while its catechol groups interact with surrounding tissue to achieve robust wound sealing. Meanwhile, the CMGZ layer contributes through a dual mechanism-its hydrophobic surface limits blood penetration, and ZIF-8 can activate the coagulation cascade; notably, ZIF-8 also confers antibacterial activity against Escherichia coli and Staphylococcus aureus. In rat models of femoral artery and liver laceration injuries, CACS@CMGZ demonstrated significantly better hemostatic performance than Combat Gauze™, and it also exhibited excellent cytocompatibility and hemocompatibility. Collectively, these findings position CACS@CMGZ as a promising hemostatic dressing that integrates rapid bleeding control, antimicrobial protection, and biological safety for emergency applications.",
+      "authors": [
+        "Yucang Shi",
+        "Peng Ni",
+        "Ziying Wang",
+        "Qianxing Wang",
+        "Ke Liu",
+        "Yan Fang",
+        "Xianmou Fan"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126017",
+      "pubdate": "2026-11-09"
+    },
+    {
+      "pmid": "43085893",
+      "title": "Structure-property evolution in corn starch-integrated cationic poly(alkyl methacrylate)-based hybrids: Composition- and cryoprocessing-controlled stimuli-responsive behavior.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Corn starch-integrated poly(hydroxypropyl methacrylate-co-2-(dimethylamino)ethyl methacrylate-co-glycidyl methacrylate) ternary hybrid gels were developed to investigate combined effects of starch content and polymerization temperature on network topology, salt-induced elasticity, stimuli-responsive behavior, and Tartrazine removal. Corn starch content ranged from 0 to 6.0% (w/v), with starch-free formulation serving as the control, while polymerization was conducted at 8 °C under conventional hydrogel-forming conditions and at -18 °C under cryogenic conditions. At lowest ionic strength (10-5 mol/L), swelling followed the order NaCl > KCl > MgCl2 > CaCl2, while increasing ionic strength induced progressive contraction. Starch incorporation reduced salt-induced volume changes and substantially enhanced network elasticity, with hydrogel containing 6.0% (w/v) corn starch exhibiting an 8.36-9.07 fold higher compressive modulus than starch-free control after swelling in KCl solutions. Cryogenic processing promoted faster water uptake and transient overshooting behavior. Hybrid networks exhibited dynamic self-healing through reversible ionic interactions, supported by time-dependent Tartrazine diffusion across the interface. Adsorption kinetics and equilibrium data followed pseudo-first-order and Freundlich models, respectively. Adsorption capacity increased with temperature, reaching a maximum of 180 mg/g. Overall, the combined effects of starch incorporation and cryogenic processing enabled tailoring of network architecture, offering a versatile strategy to modulate mechanical performance, swelling extent, and dye adsorption.",
+      "authors": [
+        "Rabia Bozbay",
+        "Nermin Orakdogen"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126016",
+      "pubdate": "2026-11-09"
+    },
+    {
+      "pmid": "43085892",
+      "title": "Alginate oligosaccharides promote maize seedling growth and nitrogen accumulation by orchestrating O-glycosylation of ZmDWARF8.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Alginate oligosaccharides (AOS), a class of marine-derived oligosaccharides, are promising eco-friendly biostimulants that have demonstrated beneficial effects on crop growth and productivity. However, how AOS exert these beneficial effects remains largely unknown, which hinders their rational application in agriculture. This study investigated the effects of AOS on maize seedling growth and nitrogen uptake and accumulation, which are important for nitrogen use efficiency (NUE) and yield formation, and explored the underlying mechanisms. AOS upregulated the O-GlcNAc transferase ZmSEC and downregulated the O-fucosyltransferase ZmSPY. These opposite changes support a model in which the balance of ZmDWARF8 O-glycosylation is shifted toward ZmSEC-mediated O-GlcNAcylation. The shift contributes to the relief of DELLA-mediated repression and to the promotion of plant growth and nitrogen utilization. Furthermore, the molecular chaperone ZmHSP90-2 recognized the intrinsically disordered regions of both enzymes, protecting them from degradation and facilitating their conformational maturation. Notably, this chaperone effect was more pronounced on ZmSEC than on ZmSPY. Collectively, these results outline a framework in which AOS contribute to the integration of protein homeostasis, dynamic O-glycosylation, and gibberellin signaling through a ZmHSP90-2-ZmSEC/ZmSPY-ZmDWARF8 cascade. These findings link molecular regulation to agronomic performance and provide a basis for the rational use of marine oligosaccharides in sustainable agriculture.",
+      "authors": [
+        "Wenhui Ma",
+        "Shuwen Wang",
+        "Wenhui Han",
+        "Yulin Fu",
+        "Lin Shen",
+        "Yuan Xiao",
+        "Jianing Cheng",
+        "Haoran Chen",
+        "Jianxu Li",
+        "Lijuan Geng",
+        "Xiaoxiao Gao",
+        "Fang Yu"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126008",
+      "pubdate": "2026-11-09"
+    },
+    {
+      "pmid": "43085889",
+      "title": "Enhancement of sizing properties of quaternized-butyrylated corn starch by nano-SiO2-g-poly(acrylic acid): Roles of amount and grafting ratio.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Quaternized-butyrylated starch (QBS, degree of substitution = 0.078), synthesized in our previous work, exhibits good sizing properties; however, these properties have not yet reached their full potential. In this study, four nano-SiO2-g-poly(acrylic acid) (nano-SiO2-g-PAA) samples were prepared and combined with QBS to further enhance its sizing properties by leveraging the favorable characteristics of nano-SiO2-g-PAA. Compared with neat nano-SiO2, incorporating nano-SiO2-g-PAA significantly enhanced paste stability and interfacial/cohesive adhesion to both cotton and polyester fibers of QBS (p < 0.05). As the nano-SiO2-g-PAA additive amount increased from 0.25 wt% to 1.50 wt%, both the apparent viscosity and viscosity stability of nano-SiO2-g-PAA/QBS paste improved, while adhesion and film elongation increased, peaking at 1.0 wt%. These properties were positively correlated with the grafting ratio, achieving optimal values at a grafting ratio of 14.31%. Validation experiments confirmed that nano-SiO2-g-PAA (14.31%, 1.0 wt%)/QBS exhibited better sizing qualities for cotton warp yarns compared to both nano-SiO2 (1.0 wt%)/QBS and QBS. Consequently, nano-SiO2-g-PAA (14.31%, 1.0 wt%)/QBS demonstrates promising potential for sizing applications on cotton and polyester yarns. This study provides insights into the optimal use of grafted nano-SiO2/modified starch composites.",
+      "authors": [
+        "Wei Li",
+        "Xuedong Cheng",
+        "Haicheng Li",
+        "Ziheng Yuan",
+        "Xun Zhang",
+        "Chaohui Zhang",
+        "Nan Zhang"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126005",
+      "pubdate": "2026-11-05"
+    },
+    {
+      "pmid": "43085888",
+      "title": "Starch-based dual-network hydrogel with low swelling, ultra-stretchability and high resilience.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Starch represents a natural, biocompatible, and degradable polymer that is widely utilized to improve mechanical, water-retention, and adhesive properties of hydrogels. However, its abundant hydroxyl groups readily absorb free water, leading to swelling behavior, which in turn weakens their mechanical performance. Herein, a low swelling starch-based dual-network hydrogel was constructed using dialdehyde starch and acrylic acid as monomers, and branched polyethyleneimine-modified Pluronic 127 (PF127-PEI) together with N,N'-methylenebisacrylamide as crosslinkers. Through hydrophobic effects, hydrogen bonding, and a dynamic synergistic network, the incorporated PF127-PEI micelles significantly suppress swelling, stabilize water content, and reinforce tensile properties and elasticity, thereby enabling the hydrogel to maintain good stretchability and elasticity even after prolonged exposure to an aqueous environment. The as-prepared hydrogels exhibit low swelling (about 29.30%), low hysteresis ratio (about 7.3%) indicating high resilience, high stretchability (an original elongation at break of 3174%, maintaining 1568% after 7 h immersion in deionized water), excellent water retention (about 70% at 24 h), and adhesiveness to fresh porcine skin (up to 9.37 kPa). Furthermore, as proof of potential application, the introduction of mesoporous polydopamine endows the hydrogel with excellent antibacterial and ROS-scavenging dual functions, demonstrating its promise for wound healing applications at exudate-rich and infection-prone moving parts.",
+      "authors": [
+        "Xiaoru Li",
+        "Yanyan Li",
+        "Jie Gao",
+        "Jian Zhang"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126004",
+      "pubdate": "2026-11-05"
+    },
+    {
+      "pmid": "43085887",
+      "title": "Structural topology of multi-component poly(tertiary amine)/carboxymethyl cellulose cationic hybrids: A comparative study on cryotropic vs. conventional gelation strategies.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Carboxymethyl cellulose (CMC)-integrated cationic hybrids were engineered via one-pot multicomponent polymerization of 2-(dimethylamino)ethyl methacrylate and N-(3-(dimethylamino)propyl methacrylamide). Varying CMC content induced a transition from \"charge-regulated formation\" to ice-segregation-driven \"spatial confinement\" at 5 and - 18 °C, resulting in distinct temperature-dependent structural topology. Elastic modulus of hybrids indicated a distinct transition from charge-regulated state at 5 °C to spatial-confinement state at -18 °C. Comparative analysis between as-prepared-state and swollen moduli of conventional hybrid hydrogels clearly demonstrated a \"crossover behavior\" that is structurally governed by polymer volume fraction. Swollen hybrid cryogels exhibited 2.9-7.4 fold higher compressive moduli than hybrid hydrogels, highlighting influence of confined cryogelation pathway on network mechanics. Swelling-induced reinforcement proves that charge-regulated networks can overcome traditional rubber elasticity limits, turning osmotic expansion into a tool for mechanical strengthening. These findings confirm systematic control of charged hybrid network mechanics through swelling-induced structural optimization. Hybrid networks demonstrated excellent anionic azorubine dye removal performance, achieving a maximum adsorption capacity of ≈497 mg/g at optimal conditions. The pseudo-second-order model fitted kinetic data well, while Sips model best described adsorption equilibrium. Overall, these findings highlight critical role of gelation strategy and structural topology in governing mechanical, swelling, stimuli-responsive, and adsorption properties of CMC-integrated cationic hybrids.",
+      "authors": [
+        "Zeynep Ulker",
+        "Rabia Bozbay",
+        "Nermin Orakdogen"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126003",
+      "pubdate": "2026-11-05"
+    },
+    {
+      "pmid": "43085886",
+      "title": "Bio-inspired ductile polysaccharide fibers via deep eutectic solvent-mediated structural evolution.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Polysaccharides are attractive feedstocks for sustainable fibers, yet their dense intermolecular interactions and restricted chain mobility often lead to brittle fibers with limited deformability. Transforming these rigid biopolymer networks into ductile fiber structures remains a central challenge for their use in mechanically adaptive materials. Herein, we report a bio-inspired wet-spinning strategy for preparing ductile chitosan-based polysaccharide fibers (dCSFs) using a choline chloride/urea deep eutectic solvent (DES) as a structural evolution modifier. Inspired by natural silk formation, the DES-mediated wet-spinning process guides the hierarchical organization of chitosan chains through solvent-regulated assembly, controlled structural fixation, and mild post-drawing. This stepwise structural evolution produces dCSFs with oriented load-bearing domains and deformable amorphous regions. As a result, these fibers exhibit tensile strength (~167 MPa), toughness (~83 MJ/m3) and reach an elongation at break of ~68%, far exceeding that of conventional chitosan fibers, which is typically below 10%. Possessing the hierarchical and dynamic network, dCSFs further exhibit moisture-responsive deformation, viscoelastic damping, impact attenuation, and acid-assisted reprocessability. This work suggests that DES-mediated wet-spinning provides a useful route for overcoming the intrinsic brittleness of polysaccharide fibers through processing-guided hierarchical structure formation, offering a potential platform for smart wearable systems.",
+      "authors": [
+        "Ziqian Zhou",
+        "Jing Wang",
+        "Shiyu Li",
+        "Kailu Song",
+        "Qilong Zhao",
+        "Ming Zhang",
+        "Chongyu Zhu"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126002",
+      "pubdate": "2026-10-31"
+    },
+    {
+      "pmid": "43085885",
+      "title": "Pickering-emulsion-mediated esterification enables surface hydrophobization of cellulose nanocrystals.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Esterification-based hydrophobization of cellulose nanocrystals (CNCs) faces a longstanding efficiency-sustainability tradeoff. Highly hydrophobic reactants exhibit low reactivity, whereas activation methods require toxic reagents, excess solvents, or energy-intensive processing. Here we report a Pickering-emulsion-mediated interfacial esterification strategy that addresses this challenge. CNCs function as both emulsion stabilizers and substrates, confining fatty acid droplets into hydrophobic domains that promote esterification of surface hydroxy groups by expelling the water byproduct from the lipophilic droplets to the surrounding aqueous phase. The strategy is applicable to fatty acids with varying chain lengths with the surface degree of substitution increasing from 0.755 (C4) to 1.659 (C18), reversing the trend typically observed in conventional esterification. C18-g-CNCs show a water contact angle of 117.2°, stable dispersibility in nonpolar solvents, and a fivefold increase in film toughness (4.91 MJ m-3), while retaining high crystallinity (~76%) and biodegradability in soil (>78% within 70 d). Technoeconomic and life-cycle assessments demonstrate reductions in production cost (51.2%) and global warming potential (80.4%) compared with acid-activated esterification. Reaction scaleup to a 10 g CNC feed further supports the process feasibility. More broadly, this work demonstrates the potential of Pickering-emulsion-mediated esterification as a potential route to efficient and sustainable surface engineering of biobased nanomaterials.",
+      "authors": [
+        "Lam Tan Hao",
+        "Inhye Kim",
+        "Seul-A Park",
+        "Sungbin Ju",
+        "Hee Jung Park",
+        "Hyeri Kim",
+        "Sunghyun Cho",
+        "Hyo Jeong Kim"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125999",
+      "pubdate": "2026-11-02"
+    },
+    {
+      "pmid": "43085884",
+      "title": "Dual-crosslinked lanthanum-modified attapulgite chitosan and polyvinyl alcohol hydrogel beads with high compressive strength for phosphate removal from water.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Phosphate pollution has become an increasingly significant driver of water body eutrophication; however, traditional adsorbents often struggle to combine high adsorption capacity with high compressive strength. Here, a readily prepared dual-crosslinked, lanthanum-modified attapulgite hydrogel bead was developed to meet the simultaneous requirements of adsorption performance and structural stability in engineering applications and to evaluate feasible end-of-life pathways. This material exhibited a Langmuir maximum adsorption capacity of 115.27 ± 2.2 mg P g-1 and a compressive strength of 2.54 ± 0.13 MPa; in terms of performance, it surpasses many existing materials. Characterization and theoretical analyses indicated that phosphate uptake was dominated by chemisorption involving ligand exchange and inner-sphere complexation, and the cross-linked network structure enhanced the material's compressive strength. The life-cycle assessment indicated that four adsorption cycles followed by final use as fertilizer provided the lowest overall environmental burden and economic cost (CNY 13,443 per 2.81 kg P) among the three routes. These results demonstrate that lanthanum-modified hydrogel beads with excellent compressive strength and structural stability possess significant practical engineering application value for phosphate removal, recovery, and resource reuse.",
+      "authors": [
+        "Jun Wang",
+        "Ying Zhang",
+        "Fukuan Li",
+        "Feng Shen",
+        "Hailang Yan",
+        "Qingsong Shi",
+        "Zhiping Huang"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125998",
+      "pubdate": "2026-10-30"
+    },
+    {
+      "pmid": "43085883",
+      "title": "Spherical cellulose II nanocrystal-enabled active films inspired by fruit peel via Pickering emulsions: Structural reinforcement, food preservation, and volatile profile regulation.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Spherical cellulose II nanocrystals (SCNCs) were employed as multifunctional polysaccharide nanostructural units to construct fruit-peel-inspired soy protein isolate (SPI) composite films with Pickering emulsion-mediated active functions. Inspired by the barrier structure and volatile oil-storage function of fruit peel, SCNCs simultaneously contributed to oil-water interfacial stabilization and dry-state film network reinforcement, establishing structural continuity between dispersed emulsion domains and the protein matrix. SCNCs cooperated with SPI to form composite interfacial layers and continuous-phase networks, and an appropriate SCNC/SPI stock-dispersion volume ratio yielded small, uniformly distributed limonene droplets with improved storage stability. Optical microscopy and cryo-SEM revealed that SCNC-mediated interfacial coverage and network confinement restricted droplet migration and coalescence. Incorporation of the optimized emulsion and separately dispersed SCNCs produced a compact multiphase structure. SCNCs primarily enhanced film compactness, mechanical strength, and moisture barrier performance, whereas the limonene-loaded emulsion improved hydrophobicity, ultraviolet shielding, and antioxidant and antibacterial activities. Molecular simulations further supported favorable noncovalent interactions between cellulose and SPI storage globulins. The optimized films delayed deterioration in salmon, banana, and strawberry and were associated with treatment-dependent differences in salmon volatile profiles during storage. This work demonstrates a SCNC-mediated strategy integrating Pickering interfacial stabilization and biopolymer network reinforcement for multifunctional sustainable films.",
+      "authors": [
+        "Xinxin Yan",
+        "Zhongwei Zhang",
+        "Huan Zhang",
+        "María E Eugenio",
+        "Raquel Martín-Sampedro",
+        "David Ibarra",
+        "Wenhui Cheng",
+        "Wangsheng Yu",
+        "Fengshan Zhang",
+        "Junlong Song",
+        "Jiaqi Guo"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125995",
+      "pubdate": "2026-10-30"
+    },
+    {
+      "pmid": "43085882",
+      "title": "Chiral cellulose nanocrystal - MXene nanocomposite architectures for resource-efficient energy storage.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "The growing demand for high-power, resource-efficient energy storage systems calls for design strategies that maximize material utilization and electrochemical performance. Two-dimensional materials such as MXenes offer high electrical conductivity but are often limited by nanosheet restacking and inefficient active material utilization. Here, we introduce a chirality-directed assembly strategy that integrates cellulose nanocrystals (CNCs) with Ti3C2Tx MXene to engineer architectured electrodes with enhanced accessibility and transport. Through evaporation-induced self-assembly, CNCs form chiral scaffolds that spatially organize MXene nanosheets via interfacial interactions, suppressing restacking and increasing effective surface area. This structural control enables efficient charge storage at significantly reduced MXene loadings. The optimized composite, containing only 10 wt% MXene, achieves a specific capacitance of 375.9 F/g at 1 mV/s, corresponding to a 182% increase compared to pure MXene electrodes. More broadly, this work establishes chirality-directed structuring as a generalizable approach for organizing two-dimensional materials into high-performance, material-efficient electrochemical systems.",
+      "authors": [
+        "Sai Gowtham Allu",
+        "Turan Gurgenc",
+        "Alif Jawad",
+        "Rehan Hasnain",
+        "Mirina E Enderlin",
+        "Luke E Finstad",
+        "Yeonjin Baek",
+        "Majid Beidaghi",
+        "Paraskevi Flouda"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125993",
+      "pubdate": "2026-10-28"
+    },
+    {
+      "pmid": "43085881",
+      "title": "Injectable, self-healing, pH-responsive, all-polysaccharide macro-, micro-, and nanogels based on oxidized hydroxypropyl pullulan and carboxymethyl chitosan.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Hydrogels based entirely on polysaccharides or their derivatives are attractive in biomedical applications such as drug delivery, wound healing, and tissue engineering. They are especially useful inside the body where biodegradability, compatibility with biological tissues, low toxicity, and minimal immune responses are key requirements. In this study, we designed single-network Schiff-base macrogels, crosslinked by dynamic imine bonds between oxidized hydroxypropyl pullulan (Ox-HPPUL) and carboxymethyl chitosan (CMCS), prepared by hydroxypropylation and selective oxidation of pullulan and carboxymethylation of chitosan, respectively. In addition, dual network (imine and ionic bonds) microgels and nanogels were prepared. The resultant macrogels possessed interconnected three-dimensional pores, while the nanogels were spherical in shape with average particle size distribution less than 100 nm in diameter. The gels exhibited injectable and self-healing properties. Additionally, in vitro release studies showed that the macrogel exhibited pH-responsive release of the model drug p-aminobenzoic acid sodium salt, with faster release at pH 5.5 than at pH 7.4. These novel hydrogels have potential application in pH-controlled drug delivery, especially for amine-containing drugs.",
+      "authors": [
+        "Chisom Friday",
+        "Cameron W Jordan",
+        "Michael J Bortner",
+        "Kevin J Edgar"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125992",
+      "pubdate": "2026-10-28"
+    },
+    {
+      "pmid": "43085879",
+      "title": "Carrageenan as a dopant and interfacial stabilizer for conductive PEDOT-GaInSn liquid metal composites toward ultrasensitive ronidazole detection.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Carrageenan (Carg), a naturally abundant sulfated polysaccharide, represents a sustainable alternative to conventional synthetic polyanionic dopants for conductive polymer engineering. Herein, we report, for the first time, a water-dispersible conductive liquid-metal ink based on Carg-doped poly(3,4-ethylenedioxythiophene) integrated with eutectic gallium-indium-tin liquid metal (PEDOT:Carg@GaInSn). The sulfate groups of Carg simultaneously act as PEDOT dopant sites and interfacial binding centers for oxidized GaInSn species, enabling the formation of a stable conductive core-shell architecture. Structural and interfacial characterization using SEM, TEM, EDS elemental mapping, FTIR, Raman spectroscopy, and X-ray photoelectron spectroscopy confirmed homogeneous encapsulation of GaInSn droplets within the PEDOT:Carg matrix and strong polysaccharide-mediated interactions at the GaInSn surface. The composite exhibited excellent colloidal stability and enhanced charge-transfer properties, with a low charge-transfer resistance of 27 Ω. As a proof-of-concept application, a PEDOT:Carg@GaInSn-modified electrode enabled sensitive electrochemical detection of ronidazole, providing a linear range of 0.05-130 μM, a detection limit of 1.05 nM, and a sensitivity of 3.92 μA μM-1 cm-2. The sensor also showed excellent reproducibility, stability, and selectivity, with recoveries of 105.0-100.9% in human blood serum and 99.0-100.0% in tap water, highlighting Carg as a versatile platform for conductive liquid-metal composites and sustainable electrochemical sensing.",
+      "authors": [
+        "Bhuvanenthiran Mutharani",
+        "Palraj Ranganathan",
+        "Fang-Chyou Chiu",
+        "Yen-Hsiang Chang",
+        "Aleksandar Staykov"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125987",
+      "pubdate": "2026-11-10"
+    },
+    {
+      "pmid": "43039574",
+      "title": "Passion fruit pectins differentially modulate toll-like receptors, macrophages, and epithelial wound healing according to molecular size.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "Pectins can modulate the immune system and epithelial barrier function. However, the contribution of molecular-size-fractionated pectins to Toll-like receptor (TLR) signaling remains poorly understood. This study aimed to determine how different size fractions of passion fruit pectin (PFP) influence Toll-like receptor (TLR) activation, macrophage cytokine production, and epithelial wound healing. High-molecular-weight PFP fractions (>90 kDa) strongly activated TLR2 (>18-fold) and TLR9 (>1.5-fold), whereas low-molecular-weight fractions (<15 kDa) inhibited TLR9 signaling. Homogalacturonan (HG) content was more associated with TLR9 activation, while type-1 rhamnogalacturonan (RG-I) was better associated with TLR2 inhibition. In macrophages, specific PFP fractions upregulated IL-8, IL-6, and IL-33, increasing TNF-α secretion in a manner potentially associated with TLR2 signaling. All PFP fractions significantly inhibited T84 migration, with post-treatment reducing values to 0.18-0.67-fold of control. α-Lactose reversed this effect, suggesting galectin-3 involvement. Tight junction genes CLDN1, ZO1, and AREG were also upregulated, indicating potential epithelial barrier enhancement. The findings provide new insights into pectin structure-function relationships to support nutritional and biomedical applications targeting gut health and immune modulation, with future mechanistic and translational evaluation. By evaluating molecular-size-fractionated pectins derived from a common botanical source, this study provides new evidence that molecular size independently contributes to pectin-mediated innate immune modulation.",
+      "authors": [
+        "Lucas de Freitas Pedrosa",
+        "Felipe Galvez-Jiron",
+        "Naschla Gasaly",
+        "Luis Silva-Lagos",
+        "Theo Borghuis",
+        "Angel D Montijo-Valdés",
+        "Gabriel López-Velázquez",
+        "Dimitrios Kouzounis",
+        "Henk Schols",
+        "João Paulo Fabi",
+        "Paul de Vos"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125997",
+      "pubdate": "2026-10-28"
+    },
+    {
+      "pmid": "43039573",
+      "title": "Photoluminescence-enhanced cellulose fiber films with unidirectional moisture conducting for passive daytime radiative cooling.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "The effectiveness of passive daytime radiative cooling (PDRC) in actual high-temperature environments is often limited due to factors such as insufficient reflectivity of the material or high humidity environment. Here, we report a photoluminescence-enhanced asymmetric cellulose fiber film with unidirectional moisture-conducting function (UMPCF) for efficient cooling and sweat regulation. The increase in the crystallinity of cellulose strengthens intrinsic photoluminescence complementing porous light scattering to improve the entire solar reflectivity for highly efficient radiative cooling. Meanwhile, the synergistic combination of wettability and pore-size gradients establishes a stable Laplace pressure difference, enabling rapid one-way moisture transport and high-performance sweat evaporative cooling capacity. Consequently, UMPCF exhibits an average solar reflectivity of 90.04% and average emissivity of 90.47% within the atmospheric window. Benefiting from the synergistic effects of radiative cooling and unidirectional moisture transport, the UMPCF can obtain a maximum cooling of 14.2 °C on the surface of the wet simulated skin in an open environment, which is 4.8 °C higher than that in dry state, and can achieve a comfortable temperature of 31.6 °C. Furthermore, the UMPCF exhibits excellent recyclability and complete biodegradability. This work demonstrates that intrinsic photoluminescence can enhance the radiative cooling performance. The strategy of combining the photoluminescence-enhanced radiative cooling with sweat evaporation may provide a new paradigm for the design of multifunctional thermal management systems.",
+      "authors": [
+        "Tianqi Xu",
+        "Fei Wang",
+        "Chaohao Huang",
+        "Wenjing Liu",
+        "Chenxi Yu",
+        "Jialin Zheng",
+        "Meng Qin",
+        "Ying Cai",
+        "Jiawen Zhang",
+        "Lingmin Yi"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125996",
+      "pubdate": "2026-10-28"
+    },
+    {
+      "pmid": "43039572",
+      "title": "Bone-inspired cellulose/hydroxyapatite composites via alginate-mediated mineralization for uranium adsorption with neural network-assisted performance prediction.",
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "abstract": "The development of efficient composite materials for the treatment of uranium-containing wastewater remains a challenge due to the nanoparticles aggregation, resulting in limited accessibility of active sites. Herein, inspired by the mineralization of hydroxyapatite (HAP) along collagen fibrils in bone, a calcium alginate-mediated strategy was developed to construct hierarchically organized HAP-mineralized alkali-treated wood powder (AW-SA@HAP). The in situ formation of HAP improved its dispersion and increased the accessibility of active sites, thereby enhancing U(VI) adsorption. The adsorption equilibrium of AW-SA@HAP for U(VI) was achieved within 120 min, exhibiting a maximum adsorption capacity of 315.70 mg g-1. Moreover, the AW-SA@HAP showed superior adsorption selectivity toward U(VI) in the presence of competing ions and remained above 90% of its adsorption efficiency after eight adsorption-desorption cycles. The excellent adsorption performance was attributed to the synergistic effects of cellulose/alginate-derived groups and HAP active sites, enabling U(VI) immobilization through electrostatic interactions, ion exchange, coordination, and precipitation. Furthermore, Shapley additive Explanations (SHAP) and Partial Dependence Plot (PDP) analyses revealed that adsorbent type, initial U(VI) concentration, and equilibrium concentration were the key factors governing U(VI) adsorption. This work provides a bioinspired strategy for constructing high-performance cellulose-based composite materials and highlights the potential of interpretable neural networks for U(VI) adsorption prediction.",
+      "authors": [
+        "Haixia Quan",
+        "Qing Wang",
+        "Peipei Liao",
+        "Qufei Hu",
+        "Meifeng Li",
+        "Yonggang Lv"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125991",
+      "pubdate": "2026-10-28"
+    }
+  ],
+  "excluded_articles": [
+    {
+      "reason": "microbe-centric: core topic is adaptive laboratory evolution of the bacterial strain Komagataeibacter nataicola itself (strain tolerance development / membrane property changes), not the polysaccharide material",
+      "article": {
+        "pmid": "42907003",
+        "title": "Adaptive laboratory evolution of Komagataeibacter nataicola for formate-tolerant bacterial cellulose biosynthesis and altered membrane properties.",
+        "pubtypes": [
+          "Journal Article"
+        ],
+        "abstract": "Formate is a representative weak-acid inhibitor in lignocellulosic hydrolysates and impairs bacterial cellulose (BC) fermentation. Here, adaptive laboratory evolution (ALE) was used to improve formate tolerance in Komagataeibacter nataicola DHU-1 under a defined formate-stress model. Parental DHU-1 was strongly inhibited at ≥30 mM formate, with almost unchanged glucose and formate concentrations and no recoverable BC. After 82 weeks of ALE, the evolved strain DHU-1-F exhibited tolerance to 300 mM formate. Under the tested conditions, no statistically significant changes in the measured fermentation traits were observed after 20 consecutive passages in formate-free medium. Under 300 mM formate, extracellular formate decreased by 164.94 mM within 7 days, while DHU-1-F produced 2.51 g/L BC, corresponding to 71.31% of its formate-free BC-producing capacity. Transcriptomic and reverse transcription quantitative polymerase chain reaction analyses implicated membrane remodeling, respiratory and redox regulation, transport adaptation, and tetrahydrofolate-linked one‑carbon metabolism. Resequencing identified five candidate mutations shared by three isolates from a single ALE population, including a truncating mutation in an EAL domain-containing protein. The resulting BC retained its cellulose I structure but showed increased transparency, a more open nanofibrous morphology, lower apparent bulk density, and reduced mechanical strength. These findings established a strain-level strategy for formate-tolerant BC biosynthesis under defined formate-stress conditions and supported evaluation in authentic or synthetic lignocellulosic hydrolysates containing mixed inhibitors.",
+        "authors": [
+          "Jiantang Chen",
+          "Lin Chen",
+          "Changrui Lu",
+          "Feng F Hong"
+        ],
+        "doi": "10.1016/j.carbpol.2026.125862",
+        "pubdate": "2026-09-15"
+      }
+    }
+  ],
+  "notes": "All 27 PubMed hits were Journal Article type with no Review-type entries (review exclusion was already enforced by the ESearch query filter NOT Review[pt]). One article (PMID 42907003, adaptive laboratory evolution of Komagataeibacter nataicola for formate-tolerant bacterial cellulose biosynthesis) was excluded per the microbe-centric exclusion criterion, since its core subject is bacterial strain evolution/membrane biology rather than the polysaccharide material itself. Final analyzed set: 26 new research articles, exceeding the 20-paper target. Within this set, 11 papers matched the cellulose focus keyword, 1 matched pectin, 4 matched hydrogel, 1 matched soybean protein isolate (overlapping with a cellulose paper), and 2 matched biomass (overlapping with cellulose papers); no papers matched paper, paper coating, or okara this round. Korean descriptions in the report were newly composed from each paper abstract content (method and key results), not copied/excerpted verbatim from the English abstract, per the language rule."
+}
