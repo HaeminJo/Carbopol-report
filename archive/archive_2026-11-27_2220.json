@@ -1,0 +1,139 @@
+{
+  "generated_at_utc": "2026-11-27T22:20:00Z",
+  "journal": "Carbohydrate Polymers",
+  "issn": "0144-8617",
+  "target_count": 20,
+  "final_count": 4,
+  "methodology_notes": {
+    "elsevier_sciencedirect_search_api": "HTTP 410 Gone - deprecated endpoint",
+    "elsevier_scopus_search_api": "OK - used for metadata, paginated full 2-year pool (2337 records, DOCTYPE=ar)",
+    "elsevier_abstract_retrieval_api": "401 AUTHORIZATION_ERROR / no dc:description field - abstracts unavailable under current API key entitlement",
+    "pubmed_eutils": "used for abstracts; cross-validated full 2-year pool (2444 records)",
+    "pmid_only_dedup_pitfall": "Initial 90-day PubMed sweep found 43 PMID-new articles, but ALL 43 were already recorded via DOI from prior Elsevier-based runs - corrected by DOI+PMID dual dedup",
+    "raw_new_doi_candidates": 10,
+    "excluded_microbe_centric": 3,
+    "excluded_non_research_notice": 1,
+    "pending_no_abstract_articles_in_press": 3
+  },
+  "excluded_microbe_centric_examples": [
+    {
+      "doi": "10.1016/j.carbpol.2024.122984",
+      "title": "Transcriptome analysis of Aureobasidium pullulans BL06 and identification of key factors affecting pullulan production."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2024.123196",
+      "title": "Increased production of pullulan in Aureobasidium pullulans YQ65 through reduction of intracellular glycogen content."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2025.123272",
+      "title": "Secretome analysis of the chitinolytic machinery of Chitiniphilus shinanonensis and its implication in chitooligosaccharide production."
+    }
+  ],
+  "pending_articles_in_press": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126029",
+      "title": "Tannic acid-mediated konjac glucomannan/soy insoluble dietary fiber composite cryogels: Ratio engineering tunes oil uptake and retention in oleogels"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126052",
+      "title": "Distinct interfacial association of cellulose nanofibrils for enhanced mechanical strength and multiple functions of composite films via enzymatic tailoring of Miscanthus biomass"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126054",
+      "title": "Anisotropic porous CNF/GO scaffold based phase change composites with enhanced heat transfer for energy storage and management"
+    }
+  ],
+  "articles": [
+    {
+      "pmid": "43085885",
+      "title": "Pickering-emulsion-mediated esterification enables surface hydrophobization of cellulose nanocrystals.",
+      "abstract": "Esterification-based hydrophobization of cellulose nanocrystals (CNCs) faces a longstanding efficiency-sustainability tradeoff. Highly hydrophobic reactants exhibit low reactivity, whereas activation methods require toxic reagents, excess solvents, or energy-intensive processing. Here we report a Pickering-emulsion-mediated interfacial esterification strategy that addresses this challenge. CNCs function as both emulsion stabilizers and substrates, confining fatty acid droplets into hydrophobic domains that promote esterification of surface hydroxy groups by expelling the water byproduct from the lipophilic droplets to the surrounding aqueous phase. The strategy is applicable to fatty acids with varying chain lengths with the surface degree of substitution increasing from 0.755 (C4) to 1.659 (C18), reversing the trend typically observed in conventional esterification. C18-g-CNCs show a water contact angle of 117.2°, stable dispersibility in nonpolar solvents, and a fivefold increase in film toughness (4.91 MJ m-3), while retaining high crystallinity (~76%) and biodegradability in soil (>78% within 70 d). Technoeconomic and life-cycle assessments demonstrate reductions in production cost (51.2%) and global warming potential (80.4%) compared with acid-activated esterification. Reaction scaleup to a 10 g CNC feed further supports the process feasibility. More broadly, this work demonstrates the potential of Pickering-emulsion-mediated esterification as a potential route to efficient and sustainable surface engineering of biobased nanomaterials.",
+      "authors": [
+        "Lam Tan Hao",
+        "Inhye Kim",
+        "Seul-A Park",
+        "Sungbin Ju",
+        "Hee Jung Park",
+        "Hyeri Kim",
+        "Sunghyun Cho",
+        "Hyo Jeong Kim"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.carbpol.2026.125999",
+      "year": "2026",
+      "month": "Dec",
+      "day": "15"
+    },
+    {
+      "pmid": "43085896",
+      "title": "Mechanochromic, self-healable and adhesive cellulose nanocrystal liquid crystal eutectogels with environment adaptability for wireless monitoring and human-computer interaction.",
+      "abstract": "Bioinspired, skin-like hydrogel conductors with robust self-healing and mechanical sensing capabilities hold great promise for next-generation soft electronics. However, conventional hydrogels suffer from freezing at subzero temperatures and dehydrating in ambient environments, significantly limiting their practical applications. Herein, a sustainable solar-induced polymerization method was developed to fabricate dynamic cellulose nanocrystal liquid crystal (CNC-LC) eutectogels. The prepared eutectogels integrated high stretchability (~800%), excellent self-healing capability (90%), stable self-adhesion (~49 kPa), extreme frost resistance (-50 °C), and robust ionic conductivity (6.27 mS cm-1) within a single matrix. Intriguingly, cholesteric CNC backbones incorporated into polymerizable deep eutectic solvents (PDES) successfully self-assembled into ordered LC structures during the photopolymerization process, which endowed the eutectogels with dynamic, deformation-responsive mechanochromic birefringence. Utilizing these merits, the eutectogel was successfully assembled into a wide-range and environment-tolerant flexible strain sensor for real-time wireless monitoring and human-computer interaction control. This work provides a versatile platform for designing wide-range and environment-tolerant wearable epidermal sensors with reliable environmental tolerance, offering great potential for smart artificial skins, wearable medical monitoring, and advanced soft robotics.",
+      "authors": [
+        "Jifei Zhang",
+        "Jie Yu",
+        "Yihao Zhang",
+        "Jincheng Zha",
+        "Bing Wang",
+        "Wenfeng Ren",
+        "Shao-Fei Sun",
+        "Sanwei Hao",
+        "Changyou Shao",
+        "Runcang Sun"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126023",
+      "year": "2026",
+      "month": "Dec",
+      "day": "15"
+    },
+    {
+      "pmid": "43085903",
+      "title": "Bilayer cellulose aerogel with distinct pore morphologies for dual-mode passive thermal management.",
+      "abstract": "Dual-mode passive thermal management requires complementary solar reflection and absorption, yet integrating distinct pore architectures within a monolithic material remains challenging. Here, we report a cellulose-based bilayer aerogel fabricated through composition-dependent ice-templated assembly. Cellulose nanofibers provide a renewable framework and interfacial connectivity between the layers. In the heating layer, Fe3+ incorporation is associated with reduced pore alignment, while Ti3C2Tx MXene enables broadband solar absorption and photothermal conversion. The cooling layer combines vertically aligned channels with SiO₂ and PDMS to promote solar reflection and infrared emission. The cooling surface exhibits a solar reflectance of 97.8% and a mid-infrared emissivity of 98.6%, whereas the heating surface achieves a solar absorptance of 96.8%. The aerogel produces a cooling-mode temperature reduction of 5.36 °C relative to the uncovered reference cavity and reaches a heating-surface temperature of 68.7 °C under one-sun irradiation. The lightweight, hydrophobic structure supports over 833 times its own weight without visible deformation. Building simulations using 35 Chinese climate files predict annual HVAC energy savings of 5.28-27.35 MJ m-2 yr-1, demonstrating the potential of this bilayer architecture for passive building thermal management.",
+      "authors": [
+        "Changying Ren",
+        "Jiyu Zhang",
+        "Yapeng Zhang",
+        "Yuhan Zong",
+        "Jiawei Wang",
+        "Chenyang Cai",
+        "Zechang Wei",
+        "Hong Lei"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126032",
+      "year": "2026",
+      "month": "Dec",
+      "day": "15"
+    },
+    {
+      "pmid": "43085907",
+      "title": "Enhanced cellulose dissolution and structure-property relationships in dry-jet wet-spun lyocell monofilaments from sequentially pretreated pulp.",
+      "abstract": "Pretreatment of dissolving pulp before NMMO dissolution is a promising route to intensify the lyocell process, yet its translation to final filament properties remains largely unexplored. Here, cellulose dopes were prepared from hardwood dissolving pulp and dry-jet wet spun into monofilaments, establishing a complete dope-to-filament property chain. The combined pretreatment reduced undissolved particles from ~690 to ~13 and the average particle size from 33.13 to 9.52 μm. Rheology revealed enhanced macromolecular disentanglement with lower viscosity (930 to 650 Pa·s) and faster relaxation (0.0234 to 0.0147 s), i.e., favorable for stable spinning. Furthermore, in the filaments, XRD confirmed that this pretreatment eliminated residual cellulose I domains and yielded a phase-pure cellulose II structure with increased crystallinity of 66.14% and an apparent crystallite size of 4.64 nm. This structural homogeneity translated into a smooth, defect-free filament surface, higher thermal stability (Tmax 329.1-332.2 °C; residual mass 8.5-12.6%) and superior tensile performance, where tenacity increased by ~20%, from 3.11 to 3.73 g/den (grams per denier) at a moderate elongation of 7.39%. These results establish the combined NaOH + cryogenic milling pretreatment as an effective, energy-efficient strategy to intensify cellulose dissolution and deliver regenerated lyocell monofilaments with improved structural uniformity, thermal resistance and tensile behavior.",
+      "authors": [
+        "Hamza Malik",
+        "Han Di",
+        "Anqi Li",
+        "Xin Lei",
+        "Jian He",
+        "Zhenyu Jiang",
+        "Hui Zhang",
+        "Yong Liu",
+        "Jianyong Yu"
+      ],
+      "pubtypes": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.carbpol.2026.126037",
+      "year": "2026",
+      "month": "Dec",
+      "day": "15"
+    }
+  ]
+}
