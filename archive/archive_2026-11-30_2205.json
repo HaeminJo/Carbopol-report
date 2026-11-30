@@ -1,0 +1,294 @@
+{
+ "run_timestamp_utc": "2026-11-30_2205",
+ "collection_methods": [
+  "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], reldate=60) - all 43 unseen-PMID candidates turned out to be already-seen by DOI, so this path yielded 0 genuinely new articles this run",
+  "Elsevier Scopus Search API (query=ISSN(0144-8617), sort=-coverDate), paginated 1125 records (coverDate range 2026-02-15 to 2026-12-15) - this was the successful path",
+  "WebSearch supplementary check - no additional new articles found"
+ ],
+ "target_count": 20,
+ "included_count": 6,
+ "excluded_count": 23,
+ "note": "Target of 20 not met; prior runs had already comprehensively collected recent journal output by DOI. Only 6 genuinely new research articles (non-review, non-erratum) were found.",
+ "included_articles": [
+  {
+   "doi": "10.1016/j.carbpol.2026.126038",
+   "title": "Dual-layer microcapsules with metal-phenolic network and sodium alginate-Dendrobium officinale polysaccharide hydrogel for enhanced probiotic delivery and metabolic modulation",
+   "authors": [
+    "Sun Chunying",
+    "Zhu Jingwen",
+    "Sun Xueyuan",
+    "Hong Kai",
+    "Jin Yan",
+    "Yin Jinjin",
+    "Wu Tao"
+   ],
+   "coverDate": "2026-12-15",
+   "subtype": "Article",
+   "source": "Elsevier Scopus Search API",
+   "is_focus": true,
+   "abstract_available": false
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126054",
+   "title": "Anisotropic porous CNF/GO scaffold based phase change composites with enhanced heat transfer for energy storage and management",
+   "authors": [
+    "Peng Jing",
+    "Li Dong",
+    "Zhang Xuezhong",
+    "Wu Yuanpeng"
+   ],
+   "coverDate": "2026-12-15",
+   "subtype": "Article",
+   "source": "Elsevier Scopus Search API",
+   "is_focus": true,
+   "abstract_available": false
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126029",
+   "title": "Tannic acid-mediated konjac glucomannan/soy insoluble dietary fiber composite cryogels: Ratio engineering tunes oil uptake and retention in oleogels",
+   "authors": [
+    "Huang Hongyan",
+    "Lv Wei",
+    "Xu Yiyang",
+    "Chen Ruoxuan",
+    "Chen Zhiyong",
+    "Deng Ronghua",
+    "Pang Jie",
+    "Wu Chunhua"
+   ],
+   "coverDate": "2026-12-15",
+   "subtype": "Article",
+   "source": "Elsevier Scopus Search API",
+   "is_focus": true,
+   "abstract_available": false
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126048",
+   "title": "TEMPO-oxidized cellulose-based gel electrolyte with enhanced efficiency of Zn2+ transport for flexible zinc-ion batteries",
+   "authors": [
+    "Lee Gayeon",
+    "Chhetri Kisan",
+    "Lee Harin",
+    "Gudal Chandan Chandru",
+    "Kim Suyeon",
+    "Baek Seung Ryong",
+    "Yoo Pil J.",
+    "Kim Jung Kyu",
+    "Chung Chan-Hwa"
+   ],
+   "coverDate": "2026-12-15",
+   "subtype": "Article",
+   "source": "Elsevier Scopus Search API",
+   "is_focus": true,
+   "abstract_available": false
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126074",
+   "title": "Flexible and high oxygen-barrier nanocellulose-based coatings via in-situ UV-crosslinking for PLA packaging films",
+   "authors": [
+    "Zhou Ling",
+    "Ding Jing",
+    "Liu Zhenzhen",
+    "Yu Yuan",
+    "Wang Yiran",
+    "Peng Yihai",
+    "Wu Hao",
+    "Zhao Xipo"
+   ],
+   "coverDate": "2026-12-15",
+   "subtype": "Article",
+   "source": "Elsevier Scopus Search API",
+   "is_focus": true,
+   "abstract_available": false
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126052",
+   "title": "Distinct interfacial association of cellulose nanofibrils for enhanced mechanical strength and multiple functions of composite films via enzymatic tailoring of Miscanthus biomass",
+   "authors": [
+    "Luo Ling",
+    "Zhang Qian",
+    "Shi Ji",
+    "Zhao Guilan",
+    "Tan Siqin",
+    "Liu Jiale",
+    "Liu Jingyuan",
+    "Liu Peng",
+    "Peng Hao",
+    "He Boyang",
+    "Wang Jing",
+    "Li Hanluo",
+    "Wang Yanting",
+    "Yu Hua",
+    "Peng Liangcai"
+   ],
+   "coverDate": "2026-12-15",
+   "subtype": "Article",
+   "source": "Elsevier Scopus Search API",
+   "is_focus": true,
+   "abstract_available": false
+  }
+ ],
+ "excluded_articles": [
+  {
+   "doi": "10.1016/j.carbpol.2026.126028",
+   "title": "Corrigendum to “Self-assembled near-infrared-photothermal antibacterial Hericium erinaceus β-glucan/tannic acid/Fe (III) hydrogel for accelerating infected wound healing” [Carbohydrate Polymers 348 (2025) 122898]",
+   "coverDate": "2026-12-15",
+   "subtype": "Erratum",
+   "exclusion_reason": "정정/철회 공지(Erratum/Retraction) - 신규 연구결과 아님"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125939",
+   "title": "Polysaccharides as process-responsive structural modulators in plant-based meat analogues: Molecular interactions, processing platforms, and product-specific design",
+   "coverDate": "2026-12-15",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126006",
+   "title": "Corrigendum to “Transparent, bio-based dielectric films with ultrahigh breakdown strength fabricated from hydrogen-bonded cellulose acetate and tannic acid for energy storage” [Carbohydrate Polymers 390 (2026) 125734]",
+   "coverDate": "2026-12-15",
+   "subtype": "Erratum",
+   "exclusion_reason": "정정/철회 공지(Erratum/Retraction) - 신규 연구결과 아님"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126036",
+   "title": "Corrigendum to “Production of cellulose nanocrystals using Brønsted Acidic Ionic Liquids (BAILs), based on anionic clusters with changes in the cation and anion's structure” [Carbohydrate Polymers 367 (2025) 124030]",
+   "coverDate": "2026-12-15",
+   "subtype": "Erratum",
+   "exclusion_reason": "정정/철회 공지(Erratum/Retraction) - 신규 연구결과 아님"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126025",
+   "title": "Structure–property relationships of welan gum and advances in multifunctional material applications",
+   "coverDate": "2026-12-15",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126007",
+   "title": "Retraction notice to “Enhanced osteogenic differentiation of MC3T3-E1 on rhBMP-2-immobilized titanium via click reaction” [Carbohydrate Polymers 103 (2014) 170–178]",
+   "coverDate": "2026-12-15",
+   "subtype": "Erratum",
+   "exclusion_reason": "정정/철회 공지(Erratum/Retraction) - 신규 연구결과 아님"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126039",
+   "title": "Pectins and other plant polysaccharides in gut–organ communication: Linking polymer structure to microbiota-mediated effects and causal evidence",
+   "coverDate": "2026-12-15",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126058",
+   "title": "Recent development on cellulose-based films for electromagnetic interference shielding: From design to multifunctionality",
+   "coverDate": "2026-12-15",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126043",
+   "title": "Radiation processing and dynamic network design in carboxymethyl chitosan hydrogels: Radical chemistry, structure–property relationships, and translational considerations",
+   "coverDate": "2026-12-15",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126053",
+   "title": "Flexible nanocellulose-based films for energy conversion: Solar cells, triboelectric nanogenerator, and osmotic energy",
+   "coverDate": "2026-12-15",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125971",
+   "title": "Nanocellulose-based 3D printing inks: From material design to biomedical applications",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125930",
+   "title": "Starch nanocrystals as programmable interfacial building blocks for pickering emulsion gels: Assembly mechanisms, hierarchical structures, and food applications",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.126001",
+   "title": "Chitosan hydrogels: Crosslinking mechanisms, environmental adaptability, and sports-health relevance",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125961",
+   "title": "Homogalacturonan-rich pectins: Sources, extraction, purification, and artificial intelligence-driven development",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125958",
+   "title": "Advances in regulation of starch structure and properties via starch-metal interactions",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125981",
+   "title": "Structure–property relationships and applications of native and chemically modified curdlan: A comprehensive review",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125989",
+   "title": "Future microalgal starch: Rational design from biosynthetic regulation to industrial production",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125965",
+   "title": "Polysaccharide-centered engineering of biomass-derived nanoparticles for precision medicine: From molecular assembly and structural deconstruction to therapeutic design",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125979",
+   "title": "Functionalized chitosan nanomaterials for biofilm eradication: A review",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125986",
+   "title": "Phosphorylated and phosphonated cellulose derivatives: Synthetic routes, properties and applications",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125926",
+   "title": "Structure-informed immunomodulation: how polysaccharides modulate selected components of the tumour immune microenvironment",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125988",
+   "title": "Extraction route as a structural design variable for starch recovered from agro-industrial residues: A review",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  },
+  {
+   "doi": "10.1016/j.carbpol.2026.125941",
+   "title": "Polysaccharide esters in drug delivery: Translation from laboratory scale toward clinical use",
+   "coverDate": "2026-12-01",
+   "subtype": "Review",
+   "exclusion_reason": "리뷰 논문"
+  }
+ ]
+}
