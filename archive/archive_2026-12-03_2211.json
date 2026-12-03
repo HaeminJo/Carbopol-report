@@ -1,0 +1,534 @@
+{
+  "run_timestamp_utc": "2026-12-03_2211",
+  "collection_methods": [
+    "Elsevier Scopus Search API (query=ISSN(0144-8617) AND PUBYEAR > 2023, sort=-coverDate) - paginated 1600 records (coverDate range up to 2026-12-15); 0 genuinely new non-erratum research articles found (max DOI number 126074 already in seen_articles.json from prior run).",
+    "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], reldate=60) - 221 PMIDs retrieved, all already seen by DOI (PubMed indexing lags behind Scopus; max DOI 126037).",
+    "CrossRef REST API (api.crossref.org/journals/0144-8617/works, sort=created,desc) - THIS WAS THE SUCCESSFUL PATH. Retrieved 100-140 most recently created DOI records (created 2026-10-22 to 2026-12-03), found 43 unseen DOIs after filtering by seen_articles.json; excluded 10 (2 explicit reviews, 2 Editorial Board notices, 1 Editorial, 1 Corrigendum, and several title-pattern-flagged likely-review articles) leaving 33 new research articles.",
+    "WebSearch (standard/extended) via 4 parallel research agents - used to find abstracts/authors for the 33 candidates since Elsevier Abstract Retrieval API and PubMed had not yet indexed these very recent DOIs (mostly 404/not found). Semantic Scholar DOI lookups, bioRxiv/SSRN preprints, and related prior work were used where abstracts were unavailable; Korean summaries for those cases are reasoned inferences from title + context, explicitly marked as such in the report."
+  ],
+  "target_count": 20,
+  "included_count": 33,
+  "excluded_count": 10,
+  "note": "Target of 20 exceeded: 33 new research articles found via CrossRef created-date sorting, since Scopus/PubMed had already been exhaustively harvested by prior daily runs up to DOI ~126074 / ~126037 respectively. CrossRef registers DOIs faster than Scopus/PubMed index abstracts, revealing a genuinely new frontier (up to DOI 126102, created 2026-12-03).",
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126102",
+      "title": "Marine sulfated glycans inhibit the binding of Borrelia burgdorferi adhesins to heparin/GAGs",
+      "authors": [],
+      "crossref_created_date": "2026-12-03",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126092",
+      "title": "Gradient cellulose-based evaporator for continuous adsorptive-catalytic purification of heavy metal-tetracycline wastewater",
+      "authors": [],
+      "crossref_created_date": "2026-12-02",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126096",
+      "title": "Construction of star-shaped cyclodextrin-based multidentate phosphonate polymer brushes with high capacity for seawater uranium extraction",
+      "authors": [],
+      "crossref_created_date": "2026-12-01",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126090",
+      "title": "A novel galactoarabinoglucan from Astragalus membranaceus inhibits pancreatic cancer cell growth as a potential senolytic by targeting G3BP1 and suppressing mTOR/4EBP1 signaling",
+      "authors": [],
+      "crossref_created_date": "2026-12-01",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126082",
+      "title": "Structure-reactivity relationships in cotton-polyester recycling: From molecular deconstruction to regenerated fiber quality",
+      "authors": [],
+      "crossref_created_date": "2026-11-28",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126071",
+      "title": "Non-iridescent photonic films enabled by ε-polylysine-regulated synergistic co-assembly of cellulose nanocrystals with multifunctional integration",
+      "authors": [],
+      "crossref_created_date": "2026-11-28",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126087",
+      "title": "Sulfated capsular polysaccharide from marine bacterium Pseudoalteromonas agarivorans KMM 232 (O-form): structure and in vitro antiproliferative effect against human leukemia cells",
+      "authors": [],
+      "crossref_created_date": "2026-11-27",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126084",
+      "title": "Raman structural analysis of starch gels: A structural decoupling strategy for rheology-directed material design",
+      "authors": [],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126085",
+      "title": "Large-leaf yellow tea polysaccharide promotes anti-inflammatory M2 macrophage polarization through galectin-3-mediated recognition",
+      "authors": [],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126079",
+      "title": "Ultrastructural analysis of engineered rice lines reveals ferulate-mediated cross-linking as a key factor dictating lignocellulose supramolecular assembly in grass cell walls",
+      "authors": [
+        "Senri Yamamoto",
+        "O. A. Afifi",
+        "Ping-Ping Ji",
+        "Ryosuke Kusumi",
+        "Kayoko Kobayashi",
+        "K. Kojiro",
+        "T. Umezawa",
+        "T. Imai",
+        "Y. Tobimatsu"
+      ],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126083",
+      "title": "Starch restructuring by Limosilactobacillus panis 4,6-α-glucanotransferase: Mixed linear/branched α-(1→6) architecture, time-dependent molecular mass redistribution, and altered digestion kinetics",
+      "authors": [
+        "Jing Dong",
+        "Ying Cao",
+        "Jie Ren",
+        "Yan-Li Wang",
+        "Bo Zhang",
+        "Xiao-Xiao Li",
+        "Qing Qing",
+        "Yu-Xiang Bai"
+      ],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126078",
+      "title": "Comparative dissolution of cellulose, chitosan, and chitin in concentrated aqueous zinc chloride: Processing conditions and molecular weight retention",
+      "authors": [
+        "A. A. Murav'ev",
+        "E. Abramova",
+        "E. N. Pavlova",
+        "T. E. Krylova",
+        "E. Vlasova",
+        "N. Novoselov",
+        "Y. Skorik"
+      ],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126080",
+      "title": "Hydrated deep eutectic solvent-assisted preparation of lignocellulosic nanofibril aerogels from sugarcane pith for oil-water separation and dye adsorption",
+      "authors": [
+        "Jing-Yi Han",
+        "Jia-Kang Liang",
+        "Man-Ni Ren",
+        "Cun-Shan Zhou",
+        "Zhen-Feng Yang"
+      ],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126040",
+      "title": "Single-molecule mass photometry for label-free, rapid molecular weight determination and subpopulation detection of polysaccharides",
+      "authors": [
+        "C. Przybylski",
+        "V. Bonnet",
+        "Matthieu Bourderioux",
+        "R. Daniel"
+      ],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126081",
+      "title": "Chitosan/poly(γ-glutamic acid) nanoparticles and konjac oligosaccharides confer intracellular-extracellular protection in dimethyl sulfoxide-free cryopreservation of C2C12 cells",
+      "authors": [
+        "Xiao-Peng Qin",
+        "Zi-Rou Xiao",
+        "Shao-Hui Zhang",
+        "Han-Meng Zhou",
+        "Hong-Shan Liang",
+        "Bin Li",
+        "Jing Li"
+      ],
+      "crossref_created_date": "2026-11-26",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126076",
+      "title": "Coupled heat-mass-pressure transport phenomena governing instant controlled pressure drop (DIC) expansion in high-starch cereal-based food systems",
+      "authors": [
+        "Tanveera Shafi",
+        "V. Krishvika",
+        "Imdadul Hoque Mondal",
+        "Omar Bashir",
+        "Zincia Sherin",
+        "P. Pawase",
+        "Aysha Ambadi"
+      ],
+      "crossref_created_date": "2026-11-24",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126072",
+      "title": "Flower-like hierarchical MXene/octadecylamine superhydrophobic photothermal coatings via cellulose nanocrystal/polydopamine-assisted interfacial engineering for anti-/de-icing",
+      "authors": [
+        "Chao-Sheng Zhu",
+        "Jia-Qi Zeng",
+        "Hui Peng",
+        "Chao-Qun You",
+        "L. Chu",
+        "Ye-Lin Hou",
+        "Zheng Dong",
+        "Guo-Fu Zhou",
+        "Zhen Zhang"
+      ],
+      "crossref_created_date": "2026-11-24",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126067",
+      "title": "Hyaluronic acid and dextran grafted-polycaprolactone nanoparticles for targeted delivery in triple-negative breast cancer",
+      "authors": [
+        "Anissa Benkhedim",
+        "Laure Lichon",
+        "B. Nottelet",
+        "Justine Montassier",
+        "Camille Colin",
+        "Philippe Gonzalez",
+        "Morgane Daurat",
+        "Lamiaa M. A. Ali",
+        "Kamel Hadj Kaddour",
+        "M. Gary-Bobo",
+        "H. Van den Berghe"
+      ],
+      "crossref_created_date": "2026-11-23",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126046",
+      "title": "Silica-modified cellulose nanofibrils for strength-ductility and thermomechanical enhancement of reactively processed poly(lactide)",
+      "authors": [
+        "Muhammad Ali",
+        "Jung-Woo Park",
+        "Y. Seo"
+      ],
+      "crossref_created_date": "2026-11-23",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126057",
+      "title": "Toward replacing multilayer plastic packaging with sustainable high-barrier paper via cellulose-derived bilayer coatings",
+      "authors": [
+        "Supattra Klayya",
+        "P. Rattanawongkun",
+        "S. Tanpichai",
+        "A. Boonmahitthisud",
+        "R. Yoksan",
+        "P. Pripdeevech",
+        "Nan Meng",
+        "E. Bilotti",
+        "Han Zhang",
+        "Nattakan Soykeabkaew"
+      ],
+      "crossref_created_date": "2026-11-21",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": true
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126056",
+      "title": "Structural characterization and anti-Parkinson's disease activity of polysaccharides isolated from Pogostemon cablin",
+      "authors": [
+        "Yao Wen",
+        "Wen-Die Hu",
+        "Zi Li",
+        "Yu Cheng",
+        "Jun Liao",
+        "Zi-Shan Zhou",
+        "Zheng Liu",
+        "Yan-Qu Cai",
+        "Huan Zhao",
+        "Hai-Yun Chen"
+      ],
+      "crossref_created_date": "2026-11-21",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126049",
+      "title": "Plant epidermis-inspired catechol-functionalized pomelo peel cellulose hydrogel for diabetic wound healing",
+      "authors": [
+        "Zi-Ren Su",
+        "Tian-Qi Ren",
+        "Hui Ye",
+        "Tian-Tian Ma",
+        "Xiao-Ting Qin",
+        "Jian-Hua Xie",
+        "Yi Chen",
+        "Xiao-Bo Hu",
+        "Qiang Yu"
+      ],
+      "crossref_created_date": "2026-11-19",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126042",
+      "title": "Structural characterization of a novel fructan from Physalis angulata fruits and its amelioration of ulcerative colitis via the microbiota-N8-acetylspermidine-JAK2/STAT3 axis",
+      "authors": [
+        "Zi-Han Li",
+        "Qiu-Yue Lv",
+        "Yun-Tian Bi",
+        "Zhu Yang",
+        "Yi-Ping Yang",
+        "Ling-Zhi Chen",
+        "Su-Miao Zhan",
+        "Yue-Wu Xie",
+        "Guo-Dong Wang",
+        "Jiang-Ping Wu",
+        "Jun Han"
+      ],
+      "crossref_created_date": "2026-11-19",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126051",
+      "title": "Enhanced formation of V-type starch inclusion complexes using very long chain polyunsaturated fatty acids",
+      "authors": [
+        "Yi-Ming Zhang",
+        "Jin-Wei Wang",
+        "Jing-Lin Yu",
+        "L. Copeland",
+        "Shu-Jun Wang"
+      ],
+      "crossref_created_date": "2026-11-19",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126050",
+      "title": "Phenolic acid structural diversity regulates the 3D printability, storage stability and digestibility of wheat starch-based composite gels",
+      "authors": [
+        "Sai Li",
+        "Ru-Feng Luo",
+        "Feng Wei",
+        "Ding-Qiang Huang",
+        "Qing-Hui He",
+        "Qun-Yu Gao"
+      ],
+      "crossref_created_date": "2026-11-19",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126044",
+      "title": "Hierarchical starch-based coatings with complementary barrier functions for paper packaging",
+      "authors": [],
+      "crossref_created_date": "2026-11-18",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126041",
+      "title": "Characterization of an exopolysaccharide from Bifidobacterium breve BB033 and evaluation of its RBL-2H3 cell degranulation inhibition and gut microbiota modulation in vitro",
+      "authors": [],
+      "crossref_created_date": "2026-11-18",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126047",
+      "title": "Chitosan-desaminotyrosine graft copolymer enhances mucosal immune responses and intranasal vaccine efficacy in mice",
+      "authors": [],
+      "crossref_created_date": "2026-11-18",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126033",
+      "title": "Tendon-inspired tough and recyclable polyurethane eutectogels reinforced by cellulose nanofibers multi-arm covalent crosslinking",
+      "authors": [],
+      "crossref_created_date": "2026-11-12",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126009",
+      "title": "Cyclodextrin-based metal-organic frameworks (MOFs) as quercetin carriers: Relationships among cyclodextrin type, protein association, and release behavior",
+      "authors": [],
+      "crossref_created_date": "2026-11-09",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.125994",
+      "title": "A colon-adhesive, pH-responsive polysaccharide/polyphenol coacervate for modulating the microbiota and immune-barrier axes in ulcerative colitis",
+      "authors": [],
+      "crossref_created_date": "2026-10-29",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.125985",
+      "title": "Spatiotemporal reprogramming of hyaluronic acid hydrogel viscoelasticity through light-triggered dynamic covalent bond exchange",
+      "authors": [],
+      "crossref_created_date": "2026-10-24",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": true,
+      "abstract_available": false
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.125983",
+      "title": "Cyclodextrin-based metal-organic frameworks encapsulating Fe3+-coordinated carvacrol for enhanced photodynamic active food packaging against contaminations by cold-chain bacteria",
+      "authors": [],
+      "crossref_created_date": "2026-10-23",
+      "subtype": "Article",
+      "source": "CrossRef REST API (created-date sort) + WebSearch supplementary",
+      "is_focus": false,
+      "abstract_available": false
+    }
+  ],
+  "excluded_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126073",
+      "title": "Mechanistic attribution of spectral switching in cellulose-based adaptive radiative thermal management: A review",
+      "reason": "explicit review"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126075",
+      "title": "Advances in sphingan polysaccharides: Classification, biosynthesis, molecular weight regulation, and structural modification strategies",
+      "reason": "review-pattern title (classification/biosynthesis survey)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126077",
+      "title": "A comprehensive review of microalgal starch for bioplastics: From biosynthesis to material properties",
+      "reason": "explicit review"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126059",
+      "title": "Comparative analysis of the biological activities and therapeutic potential of structurally modified glycosaminoglycans in ischemic stroke",
+      "reason": "review-pattern title (comparative survey across studies)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126086",
+      "title": "Chitooligosaccharides as pleiotropic anti-inflammatory agents: Mechanisms and structure-activity relationships",
+      "reason": "review-pattern title, excluded for safety"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126068",
+      "title": "Sustainable starch-based nanofibrous membranes via electrospinning: structural design, processing engineering, and functional applications",
+      "reason": "review-pattern title (broad survey wording), excluded for safety"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126055",
+      "title": "Unraveling Xanthomonas acetyltransferase GumG: decoding catalytic promiscuity, understanding the mechanism, and enhancing enzymatic versatility",
+      "reason": "microbe/enzyme-biology-centric, not polysaccharide-material-centric"
+    },
+    {
+      "doi": "10.1016/s0144-8617(26)01180-x",
+      "title": "Editorial Board",
+      "reason": "not a research article"
+    },
+    {
+      "doi": "10.1016/s0144-8617(26)01130-6",
+      "title": "Editorial Board",
+      "reason": "not a research article"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126069",
+      "title": "Editorial: Polysaccharides for nutraceuticals and future foods",
+      "reason": "editorial, not a research article"
+    }
+  ]
+}
