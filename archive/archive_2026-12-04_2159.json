@@ -1,0 +1,196 @@
+{
+  "run_timestamp_utc": "2026-12-04_2159",
+  "collection_methods": [
+    "Elsevier Scopus Search API (query=ISSN(0144-8617) AND PUBYEAR > 2025, sort=-coverDate, field=dc:identifier,prism:doi,dc:title,subtypeDescription,prism:coverDate) - checked top 125 most recent records by coverDate; 0 unseen DOIs found (fully saturated by prior daily runs).",
+    "CrossRef REST API (api.crossref.org/journals/0144-8617/works, sort=created,desc) - paginated 15 pages x 100 rows = 1500 records (created dates spanning back many months); 20 genuinely unseen DOIs found after filtering against state/seen_articles.json (3053 DOI identifiers). THIS WAS THE PRIMARY SUCCESSFUL PATH for finding the new DOI frontier.",
+    "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], reldate=90, retmax=300) - 300 PMIDs retrieved; 45 were not yet in seen_articles.json by PMID, but EFetch cross-check showed all 45 corresponded to DOIs already present in seen_articles.json (same articles, new PMID assigned later). Net new from PubMed: 0.",
+    "WebSearch (standard mode) - used to attempt abstract retrieval for the 6 confirmed-new DOIs (all are very recent Articles-in-Press from Nov-Dec 2026, not yet indexed by Scopus Abstract Retrieval API (401, no text-mining entitlement from this network) or by any secondary source). Abstracts could not be retrieved for any of the 6; Korean descriptions in the report are explicitly marked as title-based reasoned inferences. One WebSearch query (Bacillus thuringiensis gene cluster) was refused by the search backend's content filter and was not retried further.",
+    "Elsevier Abstract Retrieval API (content/abstract/doi/...) and view=FULL - returned 200 but no dc:description field (metadata-only entitlement), and 401 Unauthorized for view=FULL (no text-mining/full-text entitlement outside subscribing institutional network). Confirmed this key cannot supply abstract text in this environment."
+  ],
+  "target_count": 20,
+  "included_count": 6,
+  "excluded_count": 13,
+  "note": "Target of 20 NOT reached: only 6 genuinely new, eligible research articles found. Scopus (coverDate-sorted, top 125), CrossRef (created-date-sorted, top 1500), and PubMed (last 90 days, 300 PMIDs / 45 new PMIDs all mapping to already-seen DOIs) were all checked exhaustively; the daily collection cadence since mid-November has saturated nearly all recently-registered DOIs for this journal. Of the 20 completely new DOIs found via CrossRef created-date sorting, 14 were excluded as reviews/editorials/corrigenda/withdrawn/microbe-enzyme-centric per the eligibility criteria, leaving 6 that qualify. Proceeding with 6 as instructed when the 20-paper target cannot be met.",
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126089",
+      "title": "Chitosan oligosaccharide engineered selenium nanoparticles: Size-dependent antioxidant activity and in vivo anti-aging performance",
+      "authors": [
+        "Liu Yejing",
+        "Zhang Xianjin",
+        "Zhang Mengmeng",
+        "Wang Yueliang",
+        "Lin Bingyong",
+        "Yao Yuanyuan",
+        "Chen Lifen",
+        "Huang Hong",
+        "Xu Jianguo",
+        "Xie Baogang",
+        "Guo Longhua"
+      ],
+      "pub_date": "2026-12 (Articles in Press)",
+      "is_focus": false,
+      "focus_keyword": null,
+      "abstract_available": false,
+      "source": "CrossRef REST API (created-date sort)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126097",
+      "title": "Type 5 resistant starch: structure-dependent digestion, microbial fermentation, and prebiotic potential",
+      "authors": [
+        "Yan Shuling",
+        "Cockburn Darrell",
+        "Zang Ziyan",
+        "Wu Bei",
+        "Kong Lingyan",
+        "Guo Jiayue"
+      ],
+      "pub_date": "2026-12 (Articles in Press)",
+      "is_focus": false,
+      "focus_keyword": null,
+      "abstract_available": false,
+      "source": "CrossRef REST API (created-date sort)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126099",
+      "title": "Amino acid residues competitive adsorption drives protein specific recognition on imprinted cellulose nanofibers",
+      "authors": [
+        "Zhou Xiangyang",
+        "Ding Wurui",
+        "Zhou Yuhao",
+        "Jacob Karl I.",
+        "Guo Li",
+        "Lu Jianwei"
+      ],
+      "pub_date": "2026-12 (Articles in Press)",
+      "is_focus": true,
+      "focus_keyword": "cellulose",
+      "abstract_available": false,
+      "source": "CrossRef REST API (created-date sort)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126059",
+      "title": "Comparative analysis of the biological activities and therapeutic potential of structurally modified glycosaminoglycans in ischemic stroke",
+      "authors": [
+        "Shimekake Momo",
+        "Sekiguchi Akihiro",
+        "Sato Kazuki",
+        "Komeno Masahiro",
+        "Wada Takeshi",
+        "Akiyama Hiroshi",
+        "Zhang Fuming",
+        "Igarashi Kazuei",
+        "Toida Toshihiko",
+        "Higashi Kyohei"
+      ],
+      "pub_date": "2027-01 (Vol. 395, Articles in Press)",
+      "is_focus": false,
+      "focus_keyword": null,
+      "abstract_available": false,
+      "source": "CrossRef REST API (created-date sort)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126068",
+      "title": "Sustainable starch-based nanofibrous membranes via electrospinning: structural design, processing engineering, and functional applications",
+      "authors": [
+        "Mo Fan",
+        "Wang Min",
+        "Liang Linwei",
+        "Zhou Jiaxing",
+        "Zhou Ling",
+        "Wu Hao",
+        "Zhao Xipo"
+      ],
+      "pub_date": "2026-12 (Vol. 394, Articles in Press)",
+      "is_focus": false,
+      "focus_keyword": null,
+      "abstract_available": false,
+      "source": "CrossRef REST API (created-date sort)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.125820",
+      "title": "A N-acetylglucosamine containing exopolysaccharide from a specific gene cluster in Bacillus thuringiensis: Structural characterization and its role in UV-proof biofilm",
+      "authors": [
+        "Yang Xiaolong",
+        "Chen Lan",
+        "Su Zhongzeng",
+        "Yang Jiahong",
+        "Chen Jie",
+        "Wang Zixuan",
+        "Huang Tianpei"
+      ],
+      "pub_date": "2026-09 (Articles in Press)",
+      "is_focus": false,
+      "focus_keyword": null,
+      "abstract_available": false,
+      "source": "CrossRef REST API (created-date sort)"
+    }
+  ],
+  "excluded_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126075",
+      "title": "Advances in sphingan polysaccharides: Classification, biosynthesis, molecular weight regulation, and structural modification strategies",
+      "reason": "review-pattern title (likely review, not explicit keyword)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126086",
+      "title": "Chitooligosaccharides as pleiotropic anti-inflammatory agents: Mechanisms and structure-activity relationships",
+      "reason": "review-pattern title (likely review, not explicit keyword)"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.125915",
+      "title": "Advanced chitosan multifunctional sustainable platforms for targeted therapy in non-small cell lung cancer (NSCLC): Progress and future directions",
+      "reason": "review-pattern title ('Progress and future directions')"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126073",
+      "title": "Mechanistic attribution of spectral switching in cellulose-based adaptive radiative thermal management: A review",
+      "reason": "explicit review keyword in title"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126077",
+      "title": "A comprehensive review of microalgal starch for bioplastics: From biosynthesis to material properties",
+      "reason": "explicit review keyword in title"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126069",
+      "title": "Editorial: Polysaccharides for nutraceuticals and future foods",
+      "reason": "editorial, not original research"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2025.124677",
+      "title": "WITHDRAWN: Structure-activity relationship of oligosaccharides derived from Bletilla striata polysaccharides and wound healing promotion efficacy of its hydrogels",
+      "reason": "withdrawn article"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126055",
+      "title": "Unraveling Xanthomonas acetyltransferase GumG: decoding catalytic promiscuity, understanding the mechanism, and enhancing enzymatic versatility",
+      "reason": "microorganism/enzyme-mechanism-centric, excluded per eligibility criteria"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126088",
+      "title": "Corrigendum to a prior wound-dressing article",
+      "reason": "corrigendum"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126045",
+      "title": "Corrigendum to a prior hydrogel article",
+      "reason": "corrigendum"
+    },
+    {
+      "doi": "10.1016/s0144-8617(26)01180-x",
+      "title": "Editorial Board",
+      "reason": "editorial board notice"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2025.125498",
+      "title": "Corrigendum to a prior nano-chitosan conjugate article",
+      "reason": "corrigendum"
+    },
+    {
+      "doi": "10.1016/s0144-8617(26)01130-6",
+      "title": "Editorial Board",
+      "reason": "editorial board notice"
+    }
+  ]
+}
