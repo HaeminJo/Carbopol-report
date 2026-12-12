@@ -1,0 +1,41 @@
+{
+  "run_timestamp_utc": "2026-12-12_2154",
+  "collection_methods": [
+    "CrossRef REST API (api.crossref.org/journals/0144-8617/works, filter=from-created-date:2025-12-05, select=DOI,title,author,created,type,abstract) - paginated in 100-row pages across offsets 0-1100 (12 pages, 1,170 records = full window covering the state file's entire accumulation period) using sort=created,desc. Compared against state/seen_articles.json (5,943 identifiers at run start). Found 3 unseen DOIs. THIS WAS THE PRIMARY (and only productive) path.",
+    "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], datetype=pdat, reldate=730, retmax=300) - 300 PMIDs retrieved and EFetch-processed; 0 were unseen against DOI/PMID already known via state file, fully saturated.",
+    "Elsevier ScienceDirect/Scopus Search API (api.elsevier.com/content/search/scidir) - returned HTTP 410 Gone (endpoint retired/unavailable for this key). Elsevier Abstract Retrieval API (content/abstract/doi/<doi>) returned HTTP 404 RESOURCE_NOT_FOUND. Elsevier Article Retrieval API (content/article/doi/<doi>) returned HTTP 403 AUTHENTICATION_ERROR (insufficient entitlement) - NOT USABLE this run, consistent with prior runs.",
+    "OpenAlex API (api.openalex.org/works/https://doi.org/<doi>) - 404 Not Found for all 3 candidate DOIs (not yet indexed, consistent with same-day deposit timestamps of 2026-12-12).",
+    "WebSearch spot-checks (general Carbohydrate Polymers December 2026 query, plus per-title abstract lookups for the 3 candidates) - no additional unseen DOIs surfaced, and no external abstract text found for the 3 candidates (too recently deposited to be indexed anywhere); descriptions for these 3 were written from title content only, clearly flagged in the report."
+  ],
+  "target_count": 20,
+  "included_count": 3,
+  "excluded_count": 0,
+  "note": "Full scan of the CrossRef window matching the state file's coverage (1,170 records) surfaced only 3 unseen DOIs total, all deposited on the run date itself (2026-12-12), confirming the daily-run state file (5,943 prior identifiers) is already near-saturated for this journal at this point in time. All 3 were eligible research articles (no reviews, no microbe-centric studies) and are included, falling far short of the 20-article target purely due to limited new-article supply on this run date, not a methodology gap. None of the 3 matched the focus-keyword list (paper, cellulose, pectin, hydrogel, okara, paper coating, biomass, soybean protein isolate), so no dedicated focus subsection appears in this report.",
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126129",
+      "title": "Biosensors with immobilized chitooligosaccharides for studying chito-protein interactions using Grating-Coupled Interferometry",
+      "authors": ["Ehab El-Awaad", "Fuzhu Yang", "Lia Pérez-Rostgaard", "Maria Bender", "Andrij Pich", "Martina Delbianco", "Hans Merzendorfer"],
+      "pub_date": "2026-12-12",
+      "focus": null,
+      "desc_ko": "키토올리고당(chitooligosaccharide)을 센서 표면에 고정화하고 격자결합 간섭법(Grating-Coupled Interferometry)을 이용해 키틴 결합 단백질과의 상호작용을 무표지(label-free) 방식으로 실시간 정량 분석하는 바이오센서 플랫폼을 구축한 연구이다. 다당류 분자를 표면에 고정화하는 방식과 센서 측정 조건이 단백질 결합 검출 성능에 미치는 영향을 중심으로 다룬 것으로 파악되며, 이 논문은 당일 등재되어 초록 전문이 아직 색인되지 않아 제목 정보를 바탕으로 요약하였다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126131",
+      "title": "Structure-dependent osteogenic activity of 2-O-sulfated β-(1→6)-galactans from Caulerpa sertularioides: Impact of molecular weight and sulfate content",
+      "authors": ["Victor M. Rodrigues", "Elayne C.R. Dias", "Guilherme L. Sassaki", "Hugo A.O. Rocha", "Susana M.G. Moreira"],
+      "pub_date": "2026-12-12",
+      "focus": null,
+      "desc_ko": "녹조류 Caulerpa sertularioides에서 추출한 2-O-황산화 β-(1→6)-갈락탄을 분자량과 황산화도에 따라 세분화하여, 이들 구조적 변수가 골형성(osteogenic) 활성에 미치는 영향을 비교·분석한 구조-활성 관계 연구이다. 해조류 유래 황산화 다당류의 분자량 및 황산기 함량 조절이 골아세포 분화 유도 효능을 좌우하는 핵심 요인임을 제시한 것으로 파악되며, 당일 등재된 논문으로 초록 전문은 아직 색인되지 않아 제목을 바탕으로 요약하였다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126116",
+      "title": "A novel protein-retaining SSIIIa allele enhances resistant starch with limited grain quality trade-offs in rice",
+      "authors": ["Mengya Chen", "Chen Jin", "Laiquan Shi", "Long Zhang", "Lingshang Lin", "Enpeng Li", "Cunxu Wei"],
+      "pub_date": "2026-12-12",
+      "focus": null,
+      "desc_ko": "벼의 전분합성효소 유전자 SSIIIa의 신규 대립유전자(allele)를 발굴한 연구로, 기존의 SSIIIa 완전 기능소실 돌연변이와 달리 효소 단백질의 일부 기능을 유지한 채로 저항전분(resistant starch) 함량을 높이면서 쌀의 품질(식미 등) 저하를 최소화할 수 있음을 제시하였다. 저항전분 증대와 밥맛·외관 품질 간의 트레이드오프 문제를 완화하는 육종 전략적 대안으로서 의미가 있는 것으로 파악되며, 당일 등재된 논문이라 초록 전문은 아직 색인되지 않아 제목을 바탕으로 요약하였다."
+    }
+  ],
+  "excluded_articles": []
+}
