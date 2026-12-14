@@ -1,0 +1,72 @@
+{
+  "run_timestamp_utc": "2026-12-14 21:56 UTC",
+  "collection_methods": [
+    "Elsevier Scopus Search API (api.elsevier.com/content/search/scopus, query=ISSN(0144-8617), sort=-coverDate) - fetched top 200 results (8 pages x 25, start=0..175). All 200 were already present in state/seen_articles.json at run start (5,946 identifiers), so Scopus metadata alone yielded zero new candidates this run. Note: the previously-used ScienceDirect Search API endpoint (content/search/scidir) returned HTTP 410 Gone, confirming it is fully retired for this key; Scopus Search (content/search/scopus) is the working replacement going forward. Elsevier Abstract Retrieval API (content/abstract/doi/<doi>) returned coredata with no dc:description field under the default view, and view=META_ABS/ABS/FULL all returned 401/400 authorization errors - this API key's entitlement does not include abstract text, so abstracts could not be retrieved from Elsevier for any candidate.",
+    "CrossRef REST API (api.crossref.org/journals/0144-8617/works, filter=from-created-date:2026-12-09, select=DOI,title,author,created,type,abstract, sort=created desc) - paginated 100-row pages (offsets 0-500), 17 total records returned (API reported total-results=17, fully covering the window). Compared against state/seen_articles.json: 14 were already seen (incl. 2 Corrigenda and 1 multi-omics/transcriptomics microbial-genetics article correctly excluded by prior runs), 3 were unseen. THIS WAS THE PRIMARY (and only productive) path this run.",
+    "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], datetype=pdat, reldate=60, retmax=300) - 250 PMIDs retrieved and EFetch-processed; 0 were unseen against DOI/PMID already known via the state file - fully saturated.",
+    "WebSearch supplementary queries (general 'Carbohydrate Polymers December 2026' + per-DOI lookups for the 3 CrossRef candidates + focus-keyword queries for cellulose/pectin/hydrogel/okara/paper coating/biomass/soybean protein isolate) - no additional unseen DOIs surfaced, and no external abstract text found for the 3 candidates (too recently deposited/indexed anywhere); descriptions for all 3 were written from title content only, clearly flagged in the report."
+  ],
+  "target_count": 20,
+  "included_count": 3,
+  "excluded_count": 0,
+  "note": "Only 3 new unseen research articles found this run (vs. target 20). Evidence strongly suggests this reflects genuine low publication volume in the short ~2-day window since the prior run (2026-12-12), not a collection-method shortfall: the top 200 most-recent Scopus records (sorted by coverDate desc) were 100% already in state/seen_articles.json, and PubMed's last-60-day window (250 records) was also 100% saturated. All 3 new candidates were created in CrossRef on 2026-12-13/14, i.e. essentially same-day as this run, and have no abstract indexed anywhere yet (Elsevier abstract API lacks entitlement; CrossRef/PubMed/WebSearch all empty) - descriptions in the report were therefore written from title text only, explicitly flagged per article. All 3 passed eligibility screening: none are reviews (type=journal-article, no 'review' in title/pub_types), and none are microbe-centric (topics are cellulose nanofibril aerogel materials, a CMC hydrogel for osteochondral tissue engineering, and a plant-derived (Notopterygium incisum) immunomodulatory polysaccharide - no bacterial/fungal/yeast strain biology as the core topic).",
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126130",
+      "title": "Targeted preparation and structural characterization of an immunomodulatory type II arabinogalactan from Notopterygium incisum",
+      "authors": [
+        "Yue Yu",
+        "Weijun Qin",
+        "Weihao Chen",
+        "Baoyu Qiu",
+        "Mingkuan Yang",
+        "Shicheng Jiang",
+        "Haoran Liu",
+        "Yongbin Xu",
+        "Songshan Shi",
+        "Ning Li",
+        "Jie Chen",
+        "Shunchun Wang",
+        "Huijun Wang"
+      ],
+      "pub_date": "2026-12-14",
+      "focus": null,
+      "desc_ko": "한약재로 쓰이는 강활(Notopterygium incisum) 뿌리에서 면역조절 활성을 갖는 type II 아라비노갈락탄 다당류 분획을 목표지향적으로(targeted) 분리·정제하고 그 구조를 규명한 연구로 파악된다. 'targeted preparation'이라는 표현으로 볼 때, 여러 다당류가 혼재된 추출물에서 특정 구조의 면역조절성 분획만을 선택적으로 분리해내는 정제 전략에 초점을 맞춘 것으로 해석되며, 구조와 면역조절 활성 간의 상관관계를 규명하는 후속 분석이 포함되었을 것으로 추정된다. 이 논문은 당일 등재되어 초록 전문이 아직 어떤 데이터베이스에도 색인되지 않아 제목 정보를 바탕으로 요약하였다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126123",
+      "title": "TEMPO-oxidized cellulose nanofibrils as the structure- and char-directing phase in intrinsically fire-safe, anisotropic and soil-disintegrable thermal-insulating aerogels",
+      "authors": [
+        "Yuanxiao Yang",
+        "Ao Li",
+        "Shiyun Zhu",
+        "Junxian Xie",
+        "Wangzhao Li",
+        "Qi Chen",
+        "Junjun Chen",
+        "Peng Wang",
+        "Mizi Fan"
+      ],
+      "pub_date": "2026-12-14",
+      "focus": "cellulose",
+      "desc_ko": "TEMPO 산화 처리를 거친 셀룰로오스 나노섬유(TEMPO-oxidized CNF)를 구조 형성상이자 연소 시 탄화층 형성을 유도하는 상(char-directing phase)으로 동시에 활용하여, 별도의 난연제 첨가 없이도 자체적으로 불에 강한(intrinsically fire-safe) 단열 에어로겔을 제조한 연구로 파악된다. 제목에서 '이방성(anisotropic)'과 '토양 분해성(soil-disintegrable)'을 함께 강조하고 있어, 나노섬유의 배향을 제어해 단열 성능을 높이는 동시에 사용 후 토양 중 생분해가 가능하도록 설계한 친환경 단열재 개발 연구로 해석된다. 초록이 아직 색인되지 않아 구체적인 제조 공정 조건이나 정량적 단열·난연 성능 수치는 제목만으로는 확인할 수 없었다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126128",
+      "title": "3D printed carboxymethyl cellulose-based hydrogel with multi-stage regulated antioxidative and dual-lineage inductive capacity for osteochondral repair",
+      "authors": [
+        "Xiaoyu Yang",
+        "Xueling Yin",
+        "Wanting Xia",
+        "Ruikai Zhu",
+        "Huimin Fan",
+        "Xiaona Wu",
+        "Zhihong Zhu"
+      ],
+      "pub_date": "2026-12-13",
+      "focus": "cellulose/hydrogel",
+      "desc_ko": "카르복시메틸셀룰로오스(CMC)를 기반으로 한 하이드로겔을 3D 프린팅 기법으로 성형하여, 골연골(osteochondral) 결손 부위 재생을 위한 조직공학용 스캐폴드를 개발한 연구로 보인다. 제목에서 '다단계로 조절되는 항산화능'과 '이중 계통 분화 유도능(dual-lineage inductive capacity)'을 함께 언급하고 있어, 손상 부위의 산화 스트레스를 단계적으로 제어하면서 동시에 연골 및 연골하골 두 조직 계통으로의 세포 분화를 하나의 스캐폴드 구조 내에서 유도하도록 설계한 것으로 해석된다. 구체적인 가교 방식이나 세포실험 결과는 초록 미색인으로 확인하지 못했다."
+    }
+  ],
+  "excluded_articles": []
+}
