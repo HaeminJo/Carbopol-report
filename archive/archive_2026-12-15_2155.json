@@ -1,0 +1,32 @@
+{
+  "run_timestamp_utc": "2026-12-15T21:55:00Z",
+  "collection_methods": [
+    "CrossRef REST API (api.crossref.org/journals/0144-8617/works, filter=from-created-date:2025-01-01, select=DOI,title,author,created,type,abstract, sort=created desc) - paginated 100-row pages (26 pages, offsets 0-2500), 2,522 total records returned (API reported total-results=2522, fully covering the window). Compared against state/seen_articles.json (5,949 identifiers at run start): 2,520 were already seen, 2 were unseen. THIS WAS THE PRIMARY (and only productive) path this run.",
+    "Elsevier Scopus Search API (api.elsevier.com/content/search/scopus, query=ISSN(0144-8617), sort=-coverDate) - fetched top 250 results (10 pages x 25, start=0..225). All 250 were already present in state/seen_articles.json at run start, so Scopus metadata alone yielded zero new candidates this run. Elsevier Abstract Retrieval API (content/abstract/doi/<doi>) returned RESOURCE_NOT_FOUND for both of the 2 new candidate DOIs - they are too recently deposited (same day, 2026-12-15) to be indexed in Elsevier's abstract database yet.",
+    "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], datetype=pdat, reldate=60, retmax=300) - 189 PMIDs retrieved and EFetch-processed; 0 were unseen against DOI/PMID already known via the state file - fully saturated.",
+    "WebSearch supplementary queries (general 'Carbohydrate Polymers December 2026 cellulose' + keyword query for okara/paper coating/soybean protein isolate + per-title lookups for the 2 CrossRef candidates) - no additional unseen DOIs surfaced, and no external abstract text found for the 2 candidates (too recently deposited/indexed anywhere); descriptions for both were written from title content only, clearly flagged in the report."
+  ],
+  "target_count": 20,
+  "included_count": 2,
+  "excluded_count": 0,
+  "note": "Only 2 new unseen research articles found this run (vs. target 20). Evidence strongly suggests this reflects genuine low publication volume / near-total prior coverage rather than a collection-method shortfall: a full 2-year-deep CrossRef sweep (from-created-date:2025-01-01, 2,522 records) and the top 250 most-recent Scopus records (sorted by -coverDate) were both ~100% already in state/seen_articles.json (5,949 identifiers accumulated across prior daily runs, which also record excluded review/microbe-centric articles to prevent reprocessing). PubMed's last-60-day window (189 records) was also fully saturated. Both of the 2 new candidates were created in CrossRef on 2026-12-15, i.e. same-day as this run, and have no abstract indexed anywhere yet (Elsevier abstract API returned RESOURCE_NOT_FOUND; CrossRef/PubMed/WebSearch all empty) - descriptions in the report were therefore written from title text only, explicitly flagged per article. Both passed eligibility screening: neither is a review (type=journal-article, no 'review' in title), and neither is microbe-centric (topics are a calcium-crosslinked curdlan/cellulose-nanofiber/alginate composite film for food packaging, and a crosslinker-free physical chitosan/gelatin hydrogel scaffold for spinal cord repair - curdlan is microbially produced but the paper's focus is film structure/property engineering, not microbial biology).",
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126133",
+      "title": "Calcium-mediated structure–property regulation of curdlan/carboxylated cellulose nanofiber/sodium alginate films for steamed-bun liners",
+      "authors": ["Yue Song", "Mengliu Zhu", "He Zhu", "Yang Yu", "Jin Zhang", "Lei Yao", "Sheng Liu", "Qingjun Li", "Xinyan Qu", "Wenbo Hou"],
+      "pub_date": "2026-12-15",
+      "focus": "cellulose",
+      "desc_ko": "미생물 발효로 생산되는 다당류인 커들란(curdlan)과 카르복실화 셀룰로오스 나노섬유(carboxylated cellulose nanofiber), 소듐 알지네이트(sodium alginate)를 혼합한 복합 필름에 칼슘 이온을 가교제로 도입하여 필름의 구조와 물성을 조절한 연구로 파악된다. 제목으로 미루어 볼 때 칼슘 이온에 의한 이온성 가교 정도를 조절함으로써 필름의 기계적 강도, 치밀한 구조 형성, 수분 차단성 등 물성을 제어하고, 이를 찐빵(steamed-bun) 포장용 라이너 소재로 응용하는 데 목적이 있는 것으로 추정된다. 이 논문은 당일(2026-12-15) CrossRef에 등록되어 초록이 아직 색인되지 않아, 제목 정보만을 근거로 요약하였다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126127",
+      "title": "Crosslinker-free physical chitosan/gelatin hydrogels with centimeter-scale unidirectional microchannels for spinal cord repair",
+      "authors": ["Jun Zhou", "Alexandra Montembault", "Yaqi Wu", "Zhijian Tang", "Yifeng Zheng", "Jie Ma", "Pierre Alcouffe", "Shengwen Liu", "Yu Wang", "Laurent David"],
+      "pub_date": "2026-12-15",
+      "focus": "hydrogel",
+      "desc_ko": "화학적 가교제를 전혀 사용하지 않고 물리적 가교(crosslinker-free physical crosslinking) 방식만으로 키토산(chitosan)과 젤라틴(gelatin)을 결합하여 하이드로겔을 제조하고, 센티미터 스케일의 단방향(unidirectional) 미세채널 구조를 도입해 척수 손상 복구에 응용한 연구로 파악된다. 제목으로 볼 때 화학 가교제 사용에 따른 세포독성 문제를 피하면서도, 방향성이 뚜렷한 미세채널 구조를 통해 축삭(axon)이 한쪽 방향으로 정렬되어 재생되도록 유도하는 이방성 스캐폴드를 구현하는 데 초점을 맞춘 것으로 추정된다. 이 논문 역시 당일(2026-12-15) CrossRef에 등록되어 초록이 아직 색인되지 않아, 제목 정보만을 근거로 요약하였다."
+    }
+  ],
+  "excluded_articles": []
+}
