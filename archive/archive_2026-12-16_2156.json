@@ -1,0 +1,64 @@
+{
+  "run_timestamp_utc": "2026-12-16T21:56:00Z",
+  "collection_methods": [
+    "Elsevier Scopus Search API (api.elsevier.com/content/search/scopus, query=ISSN(0144-8617) AND PUBYEAR>2024, sort=-coverDate, view=STANDARD) - paginated 12 pages x 25 (300 results). All 300 already present in state/seen_articles.json at run start (5,951 identifiers), so 0 new candidates from this path. Note: Elsevier key available to this session only has Scopus Search + basic Abstract Retrieval (metadata only, no abstract text, no full text) authorization - ScienceDirect search endpoint and full-text/abstract-text endpoints returned 401/403.",
+    "PubMed E-utilities ESearch/EFetch (Carbohydr Polym[ta] AND Journal Article[pt] NOT Review[pt], datetype=edat, reldate=14, retmax=200) - 32 PMIDs retrieved and EFetch-processed; 0 were unseen against DOI already known via the state file - fully saturated.",
+    "CrossRef REST API (api.crossref.org/journals/0144-8617/works, filter=from-created-date:2026-12-01, select=DOI,title,author,created,type,abstract, sort=created desc, rows=100) - 42 total records returned. Compared against state/seen_articles.json (5,951 identifiers at run start): 36 already seen, 6 unseen (all created 2026-12-16, i.e. same day as this run). THIS WAS THE PRIMARY (and only productive) path this run, consistent with the prior run's finding that CrossRef surfaces same-day deposits before PubMed/Scopus/Elsevier abstract index them.",
+    "Elsevier Abstract Retrieval API (content/abstract/doi/<doi>) for the 6 CrossRef candidates returned RESOURCE_NOT_FOUND (404) for all - too recently deposited to be indexed. WebSearch supplementary queries for the 4 included titles found only tangentially related prior literature, no abstract text for the specific papers (too new to be indexed anywhere); descriptions in the report were written from title content only, explicitly flagged per article."
+  ],
+  "target_count": 20,
+  "candidates_from_crossref": 6,
+  "excluded_count": 2,
+  "included_count": 4,
+  "note": "Only 4 new unseen eligible research articles found this run (vs. target 20), out of 6 same-day CrossRef candidates (2 excluded as microbe-centric per eligibility rules). This mirrors the prior run (2026-12-15), which also found very few new candidates (2) after full Elsevier/PubMed sweeps returned 0. This reflects near-total prior coverage of the journal's backlog (5,951 identifiers accumulated across ~6 months of daily runs) combined with genuinely low same-day publication volume, not a collection-method shortfall.",
+  "included_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126146",
+      "title": "Multiscale mapping of oxidation in electron\u2013beam\u2013irradiated cellulose",
+      "authors": ["Stefanie Gross Belduma", "Irina Sulaeva", "Harri Kosonen", "Markus Bacher", "Thomas Rosenau", "Antje Potthast"],
+      "created_date": "2026-12-16",
+      "focus": "cellulose",
+      "abstract_available": false,
+      "desc_ko": "전자빔(electron beam) 조사가 셀룰로오스에 유발하는 산화 반응의 분포와 정도를 여러 공간적 스케일(분자/섬유 표면/벌크)에 걸쳐 매핑한 연구로 추정된다. 제목으로 미루어 볼 때, 조사선량에 따라 셀룰로오스 사슬에 생성되는 카르보닐·카르복실기 등 산화 관능기의 위치적 분포를 정밀하게 규명하여 전자빔 처리가 셀룰로오스의 구조적 손상 및 물성 변화에 미치는 기전을 밝히려는 목적으로 판단된다. 이 논문은 2026-12-16 CrossRef에 당일 등록되어 초록이 아직 어떤 데이터베이스에도 색인되지 않아, 본 요약은 제목 정보만을 근거로 작성하였다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126137",
+      "title": "Molecular insight into pectin\u2013gut microbiota\u2013metabolites interactions: How the molecular structure of pectins from broccoli, carrot and pumpkin modulate gut microbial fermentability",
+      "authors": ["Yuanyuan Zhao", "Violetta Aru", "Andreas Garner", "Yu Peng", "Boqin Qin", "Kai Wu", "Xiaoyan Zhao", "S\u00f8ren Balling Engelsen"],
+      "created_date": "2026-12-16",
+      "focus": "pectin",
+      "abstract_available": false,
+      "desc_ko": "브로콜리, 당근, 호박에서 추출한 펙틴들의 분자 구조적 차이가 장내 미생물에 의한 발효성(fermentability) 및 대사산물(metabolites) 생성 양상에 어떻게 영향을 미치는지를 규명한 연구로 추정된다. 제목상 서로 다른 식물 유래 펙틴의 구조적 특성(에스터화도, 당 조성 등으로 추정)과 장내 미생물군집·대사체 반응 사이의 상관관계를 비교 분석하여 구조-기능 관계를 제시하려는 목적으로 판단되며, 핵심 주제가 펙틴이라는 다당류 소재의 구조-기능 규명이므로 수집 대상으로 포함하였다. 2026-12-16 당일 등록으로 초록이 아직 색인되지 않아 제목 정보만을 근거로 요약하였다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126142",
+      "title": "One-pot multi-enzyme cascade synthesis and refining of large-ring cyclodextrins from high-concentration maize starch",
+      "authors": ["Yazhen Wu", "Yinqi Song", "Jiawei Sui", "Xiaoxiao Li", "Zhengyu Jin", "Yuxiang Bai"],
+      "created_date": "2026-12-16",
+      "focus": "none",
+      "abstract_available": false,
+      "desc_ko": "고농도 옥수수 전분을 기질로 사용하여 여러 효소를 하나의 반응조에서 순차적으로 작용시키는 원-팟(one-pot) 다중효소 캐스케이드 방식으로 대형 고리(large-ring) 사이클로덱스트린을 합성하고, 이를 정제(refining)하는 공정까지 함께 개발한 연구로 추정된다. 제목으로 볼 때 반응 효율(수율)과 정제 공정의 최적화를 통해 고농도 기질 조건에서도 공정 적용이 가능하도록 하는 데 초점이 맞춰진 것으로 판단된다. 당일 등록으로 초록 미색인, 제목 기반 서술이다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126141",
+      "title": "Hierarchical structural evolution and formation mechanism of starch nanocrystals by acid-thermal treatment: The role of amylose content",
+      "authors": ["Bo Liu", "Zihao Yang", "Yuming Zhang", "Hui Zhou", "Jie Luo", "Qian Xiao"],
+      "created_date": "2026-12-16",
+      "focus": "none",
+      "abstract_available": false,
+      "desc_ko": "산-열처리(acid-thermal treatment)를 통해 전분 나노결정을 제조하는 과정에서, 아밀로스 함량이 나노결정의 계층적 구조 형성 과정과 그 형성 메커니즘에 어떤 영향을 미치는지를 규명한 연구로 추정된다. 제목상 아밀로스 함량이 서로 다른 전분 시료들을 비교 분석하여 산-열처리에 따른 결정 구조의 단계적 변화 경로를 구조적으로 설명하려는 목적으로 판단된다. 당일 등록으로 초록 미색인, 제목 기반 서술이다."
+    }
+  ],
+  "excluded_articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126135",
+      "title": "Polysaccharide utilization loci in gut Bacteroides: From glycan recognition to community interactions and evolutionary adaptation",
+      "reason": "미생물(Bacteroides) 자체의 생물학적 특성·당 인식 기전·군집 내 상호작용 및 진화적 적응을 핵심 주제로 다루는 논문으로, 미생물 중심 논문 배제 기준에 해당하여 제외"
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126132",
+      "title": "High-titer and chain-size-tunable heparosan biosynthesis in engineered non-pathogenic Escherichia coli",
+      "reason": "유전적으로 개조된 대장균(E. coli) 균주를 이용한 생합성 역가(titer) 최적화 및 균주 개발이 핵심 주제로, 미생물 중심 논문 배제 기준에 해당하여 제외"
+    }
+  ]
+}
