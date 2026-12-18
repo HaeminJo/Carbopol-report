@@ -1,0 +1,76 @@
+{
+  "run_timestamp_utc": "2026-12-18_2205",
+  "source_methods": [
+    "elsevier_scopus_search_api",
+    "pubmed_eutils",
+    "crossref_works_api_created_date"
+  ],
+  "target_count": 20,
+  "collected_count": 8,
+  "articles": [
+    {
+      "doi": "10.1016/j.carbpol.2026.126147",
+      "title": "High-sensitivity wearable strain sensors based on conductive cellulose microsphere arrays",
+      "authors": "Minzhang Chen, Xuanran Li, Miaoqian Zhang, Chaoxu Li, Ang Lu",
+      "pubdate": "2026-12",
+      "group": "cellulose",
+      "desc_kr": "전도성을 부여한 셀룰로오스 마이크로스피어를 배열(array) 구조로 구성하여 웨어러블 스트레인(변형) 센서를 제작한 연구로, 마이크로스피어 단위 구조를 이용해 센서의 민감도를 높이는 데 초점을 맞춘 것으로 보인다. 신체 움직임이나 미세한 기계적 변형을 전기 신호로 감지하는 웨어러블 헬스케어·모션 센서 응용을 겨냥한 소재 개발로 판단된다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126140",
+      "title": "Effect of press-drying temperature on the susceptibility of bacterial cellulose nanopapers to TEMPO oxidation induced swelling",
+      "authors": "Kris Y. Yang, Joanne Li, Jiayi Amy Sun, Daniela Wloch, Koon-Yang Lee",
+      "pubdate": "2026-12",
+      "group": "cellulose",
+      "desc_kr": "박테리아 셀룰로오스로 제조한 나노페이퍼의 프레스 건조(press-drying) 온도가, 이후 TEMPO 산화 처리 시 나타나는 팽윤 거동에 어떤 영향을 미치는지를 분석한 연구로, 건조 공정 조건에 따라 나노셀룰로오스 네트워크의 치밀도와 수분 흡수·팽윤 특성이 달라짐을 규명하고자 한 것으로 보인다. 종이형 소재(나노페이퍼)의 가공 조건 최적화 관점에서 공정-구조-물성 상관관계를 다룬 논문으로 판단된다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126091",
+      "title": "Deciphering chiral adhesive sites on cellulose in neural cell behaviors",
+      "authors": "Wenyu Zou, Xiaoying Wang, Mingguang Ren, Xinkang Cui, Weimu Li, Fang Wang, Shiyu Huang, Qin Wu, Huimin Wu, Keyin Liu, Yibao Chen, Fangong Kong",
+      "pubdate": "2026-12",
+      "group": "cellulose",
+      "desc_kr": "셀룰로오스 표면에 존재하는 카이랄(chiral) 접착 부위가 신경세포의 부착과 거동에 미치는 영향을 규명하고자 한 연구로, 셀룰로오스 기반 소재를 신경조직공학용 스캐폴드나 바이오메디컬 소재로 응용하기 위한 세포-소재 상호작용 메커니즘 규명을 목표로 한 것으로 보인다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126144",
+      "title": "Anisotropic cellulose foams fabricated via ambient pressure drying",
+      "authors": "Yinuo Wei, Qianning He, Ziyue Lu, Kuankuan Shen, Xinyuan Cheng, Ang Lu",
+      "pubdate": "2026-12",
+      "group": "cellulose",
+      "desc_kr": "상압(ambient pressure) 건조 공정만으로 이방성(anisotropic) 구조를 갖는 셀룰로오스 폼을 제조한 연구로, 초임계 건조나 동결건조 같은 고비용 공정 없이도 방향성 있는 다공성 구조를 구현하는 저에너지 제조 경로를 제안한 것으로 보인다. 단열재나 경량 구조재 등으로의 응용을 염두에 둔 셀룰로오스 폼 제조 공정 연구로 판단된다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126149",
+      "title": "Highly elastic bacterial cellulose-based aerogel triboelectric nanogenerator with a soft–hard structural design",
+      "authors": "Hao Yin, Chang Yun, Yicheng Wei, Yaru Li, Yiwen Fan, Ying Li, Xiaoxiao Wei, Zhenfang Zhang, Qingling Zhang, Fenglei Zhou, Chengkun Liu",
+      "pubdate": "2026-12",
+      "group": "cellulose",
+      "desc_kr": "박테리아 셀룰로오스 기반 에어로젤에 연성-경성(soft-hard) 복합 구조 설계를 적용하여 높은 탄성과 함께 마찰전기 나노발전기(TENG) 성능을 구현한 연구로, 바이오매스 유래 소재를 활용한 자가발전형 웨어러블 에너지 하베스팅 소자 개발을 다룬 것으로 보인다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126136",
+      "title": "Tailoring antioxidant hydroxypropyl cellulose through click chemistry: Preserving biological function after polymer immobilization",
+      "authors": "Daniel Cañamares, Aida Flores, Marta S. Gómez-Serranillos, José A. Valdés, Jesús L. Pablos, Pilar Gómez-Serranillos, María J. Hernáiz",
+      "pubdate": "2026-12",
+      "group": "cellulose",
+      "desc_kr": "클릭화학(click chemistry)을 이용해 하이드록시프로필셀룰로오스에 항산화 작용기를 고정화하면서도, 해당 작용기의 생리활성(항산화능)이 고분자 사슬에 결합된 이후에도 그대로 유지되도록 설계한 연구로, 셀룰로오스 유도체를 화학적으로 개질할 때 흔히 발생하는 생리활성 저하 문제를 클릭화학적 접합 방식으로 해결하고자 한 시도로 보인다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126138",
+      "title": "Production and characterization of a novel EPS isolated from K. pseudosacchari TL13",
+      "authors": "Sergio D'Ambrosio, Angela Casillo, Celeste Di Meo, Maria d'Agostino, Antonella D'Agostino, Maria Michela Corsaro, Noemi Costanzo, Chiara Schiraldi, Valeria Ventorino, Donatella Cimini",
+      "pubdate": "2026-12",
+      "group": "other",
+      "desc_kr": "K. pseudosacchari TL13 균주가 생산하는 신규 세포외다당류(EPS)의 생산 조건과 구조적 특성을 규명한 연구로, 제목상 균주 자체의 생물학적 특성·배양 최적화보다는 해당 균주가 분비하는 다당류 소재의 분리·정제와 화학구조 분석에 초점을 맞춘 것으로 판단되어 다당류 소재 연구로 분류하였다. 신규 미생물 유래 다당류 자원을 발굴하고 그 구조와 물성을 규명하려는 시도로 보인다."
+    },
+    {
+      "doi": "10.1016/j.carbpol.2026.126134",
+      "title": "Protonation-regulated chitosan-magnetite microneedles for glucose-responsive insulin transport",
+      "authors": "Yu-Jin Lee, Sun Young Nam, Ye-Sung Lee, Han-Sem Kim, Ueon Sang Shin",
+      "pubdate": "2027-01",
+      "group": "other",
+      "desc_kr": "키토산과 마그네타이트(자성 산화철) 나노입자를 복합화한 마이크로니들을 제작하고, 양성자화(protonation) 정도를 조절하여 혈당 변화에 반응하는 인슐린 전달 거동을 구현한 연구로, 경피 약물전달 시스템에서 pH·이온화 상태에 따라 달라지는 키토산의 전하 특성을 활용한 스마트 반응형 전달체 설계를 다룬 것으로 보인다."
+    }
+  ]
+}
